@@ -120,16 +120,19 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=&extensi
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en_US@rg=dezzz; timezone=Europe/Berlin
 #EXTVLCOPT:http-header=Authorization: Bearer 5A075EDBF4B741D057A8BE23CC4591E3
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=&extension=ts&play_token=tChK7d4lQA
-#EXTINF:-1 tvg-id="1174213" tvg-name="UK┃ TNT SPORTS ULTIMATE 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png" group-title="UK┃ TNT SPORTS RAW DOLBY" tvg-chno="4387",UK┃ TNT SPORTS ULTIMATE 4K
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG250
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en_US@rg=dezzz; timezone=Europe/Berlin
-#EXTVLCOPT:http-header=Authorization: Bearer 5A075EDBF4B741D057A8BE23CC4591E3
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=ight-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174213&extension=ts&play&extension=ts
+
+#EXTINF:-1 tvg-id="1174213" tvg-name="┃UK┃ TNT SPORTS ULTIMATE 4K" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/TNT SPORTS/TNT SPORTS.png" group-title="[main.light-ott.net] ┃UK┃ TNT SPORTS RAW DOLBY" tvg-chno="4498",┃UK┃ TNT SPORTS ULTIMATE 4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D7BC186787CF619CCD94ECFBC3DDB8B9
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174213&extension=ts&play_token=oy2LjdiBCN
+
 #EXTINF:-1 tvg-id="1174218" tvg-name="UK┃ TNT SPORTS 1 RAW 50FPS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png" group-title="UK┃ TNT SPORTS RAW DOLBY" tvg-chno="4388",UK┃ TNT SPORTS 1 RAW 50FPS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG250
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en_US@rg=dezzz; timezone=Europe/Berlin
 #EXTVLCOPT:http-header=Authorization: Bearer 5A075EDBF4B741D057A8BE23CC4591E3
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=ight-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174218&extension=ts&play&extension=ts
+
 #EXTINF:-1 tvg-id="1174219" tvg-name="UK┃ TNT SPORTS 2 RAW 50FPS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png" group-title="UK┃ TNT SPORTS RAW DOLBY" tvg-chno="4389",UK┃ TNT SPORTS 2 RAW 50FPS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG250
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en_US@rg=dezzz; timezone=Europe/Berlin
