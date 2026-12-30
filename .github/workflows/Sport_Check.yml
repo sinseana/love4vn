@@ -50,7 +50,7 @@ jobs:
 
       - name: Download script and check playlist 📺    
         run: |
-          python iptv-checker.py -p playlist.m3u8 -s playlistchecked.m3u8 -t $NUM_THREADS -ft $TIMEOUT
+          python playlist_check.py -i playlist.m3u8 -o playlistchecked.m3u8 --skip-resolution-check --url-timeout $TIMEOUT --url-workers $NUM_THREADS
         env:
           NUM_THREADS: ${{ inputs.NUM_THREADS }}
           TIMEOUT: ${{ inputs.TIMEOUT }}  
@@ -68,5 +68,5 @@ jobs:
         with:
            name: playlistchecked
            path: playlistchecked.m3u8
-           retention-days: 0
+           retention-days: 1
            compression-level: 6

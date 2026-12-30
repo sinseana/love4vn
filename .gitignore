@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pydeps/
+.venv/
+*.log
+iptv_check.log
+error_log.txt
+translate_*.txt
+error_*.txt
+other/
+checked.m3u
+S_check.m3u

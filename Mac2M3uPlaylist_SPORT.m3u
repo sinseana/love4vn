@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://groundhogday.in:80/xmltv.php?username=Jok123&password=Jok123" x-tvg-url-time-shift="7"
+#EXTM3U
 #EXTINF:-1 tvg-id="skysportsmaineventfhd" tvg-name="Sky Sports Main Event FHD" tvg-logo="http://wizardapks.co.uk/picons/SkySports/SSME.png" group-title="Sports",Sky Sports Main Event FHD
 http://groundhogday.in:80/live/Jok123/Jok123/606.ts
 #EXTINF:-1 tvg-id="skysportsmaineventhd" tvg-name="Sky Sports Main Event HD" tvg-logo="http://wizardapks.co.uk/picons/SkySports/SSME.png" group-title="Sports",Sky Sports Main Event HD
@@ -149,15 +149,15 @@ http://groundhogday.in:80/live/Jok123/Jok123/5647221.ts
 http://groundhogday.in:80/live/Jok123/Jok123/855125.ts
 #EXTINF:-1 tvg-id="dirtvisionnow|24/7" tvg-name="Dirtvision Now | 24/7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1eVUfk2T7qF7wYb9PY4MN8KnOBT_ombKO0Hp2xGVyETRRX1gSQ0U20zf3y1a_yTQVrg&usqp=CAU" group-title="Motorsport Events",Dirtvision Now | 24/7
 http://groundhogday.in:80/live/Jok123/Jok123/3416470.ts
-#EXTINF:-1 tvg-id="motogp|ob1feed" tvg-name="MotoGP |  OB1 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP |  OB1 Feed
+#EXTINF:-1 tvg-id="motogp|ob1feed" tvg-name="MotoGP |  OB1 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP | OB1 Feed
 http://groundhogday.in:80/live/Jok123/Jok123/3416123.ts
-#EXTINF:-1 tvg-id="motogp|ob2feed" tvg-name="MotoGP |  OB2 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP |  OB2 Feed
+#EXTINF:-1 tvg-id="motogp|ob2feed" tvg-name="MotoGP |  OB2 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP | OB2 Feed
 http://groundhogday.in:80/live/Jok123/Jok123/3416124.ts
-#EXTINF:-1 tvg-id="motogp|ob3feed" tvg-name="MotoGP |  OB3 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP |  OB3 Feed
+#EXTINF:-1 tvg-id="motogp|ob3feed" tvg-name="MotoGP |  OB3 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP | OB3 Feed
 http://groundhogday.in:80/live/Jok123/Jok123/3416125.ts
-#EXTINF:-1 tvg-id="motogp|ob4feed" tvg-name="MotoGP |  OB4 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP |  OB4 Feed
+#EXTINF:-1 tvg-id="motogp|ob4feed" tvg-name="MotoGP |  OB4 Feed" tvg-logo="" group-title="Motorsport Events",MotoGP | OB4 Feed
 http://groundhogday.in:80/live/Jok123/Jok123/3416126.ts
-#EXTINF:-1 tvg-id="motogp|helifeed" tvg-name="MotoGP |  HELI Feed" tvg-logo="" group-title="Motorsport Events",MotoGP |  HELI Feed
+#EXTINF:-1 tvg-id="motogp|helifeed" tvg-name="MotoGP |  HELI Feed" tvg-logo="" group-title="Motorsport Events",MotoGP | HELI Feed
 http://groundhogday.in:80/live/Jok123/Jok123/3416127.ts
 #EXTINF:-1 tvg-id="motogp|ambientfeed" tvg-name="Moto GP | Ambient Feed" tvg-logo="" group-title="Motorsport Events",Moto GP | Ambient Feed
 http://groundhogday.in:80/live/Jok123/Jok123/3416128.ts
@@ -337,7 +337,7 @@ http://groundhogday.in:80/live/Jok123/Jok123/1003702.ts
 http://groundhogday.in:80/live/Jok123/Jok123/854070.ts
 #EXTINF:-1 tvg-id="motor15:" tvg-name="MOTOR15:" tvg-logo="" group-title="Motorsport Events",MOTOR15:
 http://groundhogday.in:80/live/Jok123/Jok123/900918.ts
-#EXTINF:-1 tvg-id="motor16:tasmaniarace3andday2" tvg-name="MOTOR16:  TASMANIA RACE 3 and DAY2" tvg-logo="" group-title="Motorsport Events",MOTOR16:  TASMANIA RACE 3 and DAY2
+#EXTINF:-1 tvg-id="motor16:tasmaniarace3andday2" tvg-name="MOTOR16:  TASMANIA RACE 3 and DAY2" tvg-logo="" group-title="Motorsport Events",MOTOR16: TASMANIA RACE 3 and DAY2
 http://groundhogday.in:80/live/Jok123/Jok123/900917.ts
 #EXTINF:-1 tvg-id="motor17:" tvg-name="MOTOR17:" tvg-logo="" group-title="Motorsport Events",MOTOR17:
 http://groundhogday.in:80/live/Jok123/Jok123/900916.ts
@@ -759,7 +759,7 @@ http://groundhogday.in:80/live/Jok123/Jok123/853990.ts
 http://groundhogday.in:80/live/Jok123/Jok123/853989.ts
 #EXTINF:-1 tvg-id="live16:flowsportextra5" tvg-name="LIVE16: Flow Sport Extra 5" tvg-logo="" group-title="World Sports",LIVE16: Flow Sport Extra 5
 http://groundhogday.in:80/live/Jok123/Jok123/853988.ts
-#EXTINF:-1 tvg-id="live17:caribbean:rushsport" tvg-name="LIVE17:  Caribbean : RUSH Sport" tvg-logo="" group-title="World Sports",LIVE17:  Caribbean : RUSH Sport
+#EXTINF:-1 tvg-id="live17:caribbean:rushsport" tvg-name="LIVE17:  Caribbean : RUSH Sport" tvg-logo="" group-title="World Sports",LIVE17: Caribbean : RUSH Sport
 http://groundhogday.in:80/live/Jok123/Jok123/853987.ts
 #EXTINF:-1 tvg-id="usaeleven" tvg-name="USA -ELEVEN" tvg-logo="" group-title="World Sports",USA -ELEVEN
 http://groundhogday.in:80/live/Jok123/Jok123/853980.ts
@@ -1655,13 +1655,13 @@ http://groundhogday.in:80/live/Jok123/Jok123/1010988.ts
 http://groundhogday.in:80/live/Jok123/Jok123/1010987.ts
 #EXTINF:-1 tvg-id="livefootball17:huddersfieldtownvsburnley15:00" tvg-name="Live Football 17: Huddersfield Town vs Burnley 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 17: Huddersfield Town vs Burnley 15:00
 http://groundhogday.in:80/live/Jok123/Jok123/1010986.ts
-#EXTINF:-1 tvg-id="livefootball18:readingvsportsmouth15:00" tvg-name="Live Football 18:  Reading vs Portsmouth 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 18:  Reading vs Portsmouth 15:00
+#EXTINF:-1 tvg-id="livefootball18:readingvsportsmouth15:00" tvg-name="Live Football 18:  Reading vs Portsmouth 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 18: Reading vs Portsmouth 15:00
 http://groundhogday.in:80/live/Jok123/Jok123/1010985.ts
 #EXTINF:-1 tvg-id="livefootball19:queensparkrangersvsheerenveen15:00" tvg-name="Live Football 19: Queens Park Rangers vs Heerenveen 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 19: Queens Park Rangers vs Heerenveen 15:00
 http://groundhogday.in:80/live/Jok123/Jok123/1010984.ts
 #EXTINF:-1 tvg-id="livefootball20:nottscountyvscardiffcity15:00" tvg-name="Live Football 20: Notts County vs Cardiff City 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 20: Notts County vs Cardiff City 15:00
 http://groundhogday.in:80/live/Jok123/Jok123/1010983.ts
-#EXTINF:-1 tvg-id="livefootball21:stockportcountyvshullcity15:00" tvg-name="Live Football  21 : Stockport County vs Hull City 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football  21 : Stockport County vs Hull City 15:00
+#EXTINF:-1 tvg-id="livefootball21:stockportcountyvshullcity15:00" tvg-name="Live Football  21 : Stockport County vs Hull City 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 21 : Stockport County vs Hull City 15:00
 http://groundhogday.in:80/live/Jok123/Jok123/1010982.ts
 #EXTINF:-1 tvg-id="livefootball22:northamptontownvsbirminghamcity15:00" tvg-name="Live Football 22: Northampton Town vs Birmingham City 15:00" tvg-logo="https://play-lh.googleusercontent.com/TpkRV7LeZ1p6pFq2bkejGZAGlwdciSH4VlMX-zl-c-59q6yLoDxGgrv6NBvpsjzceBU" group-title="Live Cup/Football Events 2",Live Football 22: Northampton Town vs Birmingham City 15:00
 http://groundhogday.in:80/live/Jok123/Jok123/1010981.ts
@@ -1981,7 +1981,7 @@ http://groundhogday.in:80/live/Jok123/Jok123/7345643.ts
 http://groundhogday.in:80/live/Jok123/Jok123/7345642.ts
 #EXTINF:-1 tvg-id="ca|fubosports10" tvg-name="CA | Fubo Sports 10" tvg-logo="https://yt3.googleusercontent.com/VrlFdA3soHwEF4hHyTjzdRDRHLqa0NziTQzZJfem-YiiHAvXLqqoy3zb14-QdL1FwmYM1Cn6spw=s900-c-k-c0x00ffffff-no-rj" group-title="Fubo Sports",CA | Fubo Sports 10
 http://groundhogday.in:80/live/Jok123/Jok123/7345641.ts
-#EXTINF:-1 tvg-id="f1tv|racefeed" tvg-name="F1 TV |  Race Feed" tvg-logo="" group-title="Motorsport Events",F1 TV |  Race Feed
+#EXTINF:-1 tvg-id="f1tv|racefeed" tvg-name="F1 TV |  Race Feed" tvg-logo="" group-title="Motorsport Events",F1 TV | Race Feed
 http://groundhogday.in:80/live/Jok123/Jok123/7345629.ts
 #EXTINF:-1 tvg-id="f1tv|racedatafeed" tvg-name="F1 TV | Race Data Feed" tvg-logo="" group-title="Motorsport Events",F1 TV | Race Data Feed
 http://groundhogday.in:80/live/Jok123/Jok123/7345628.ts

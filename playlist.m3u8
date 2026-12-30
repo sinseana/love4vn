@@ -1,128 +1,129 @@
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://raw.githubusercontent.com/blackbirdstudiorus/LoganetXIPTV/main/IMG_20230719_152756.png", Астрахань Спорт
+#EXTM3U
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://raw.githubusercontent.com/blackbirdstudiorus/LoganetXIPTV/main/IMG_20230719_152756.png",Астрахань Спорт
 http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Беларусь 5 Интернет
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Беларусь 5 Интернет
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int/playlist.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Бокс ТВ
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Бокс ТВ
 http://31.210.208.171:8080/box_tv/index.m3u8?token=+W2MSER
-#EXTINF:-1 catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🎎|Selection Sport|🎎" tvg-id="match-tv", Матч! (Архив)
+#EXTINF:-1 catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🎎|Selection Sport|🎎" tvg-id="match-tv",Матч! (Архив)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🎎|Selection Sport|🎎" tvg-id="match-tv", Матч! +7 (Архив)
+#EXTINF:-1 catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🎎|Selection Sport|🎎" tvg-id="match-tv",Матч! +7 (Архив)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV_7/variant.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч!
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч!
 http://catchup.videoline.ru/match/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! HD
 http://185.23.80.29:8080/MATCH!_HD/index.m3u8?token=test
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Арена
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Арена
 http://tv.streams.baikal-telecom.net:8080/MatchArena/mpegts
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Боец 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Боец
 http://87.120.142.11:18000/Match!
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Игра 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Игра
 http://31.210.208.171:8080/match_igra/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Планета
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Планета
 http://stream02.vnet.am/MatchPlaneta/playlist.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Премьер HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Премьер HD
 https://tv.movielab.pro/250/video.m3u8?token=a523b88136fdd03d873f3ffebe1219605214765f-4326e5727fb1abb7dc2d14568cd9364c-1741513417-1741427017
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Страна
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Страна
 http://flu.ttk.mx:90/Strana/mono.m3u8?token=hs06e
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Футбол 1 HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Футбол 1 HD
 http://flu.ttk.mx:90/Football_1HD/mono.m3u8?token=hs06e
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Футбол 2 HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Футбол 2 HD
 http://flu.ttk.mx:90/Football_2HD/mono.m3u8?token=hs06e
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Матч! Футбол 3 HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Матч! Футбол 3 HD
 http://flu.ttk.mx:90/Football_3HD/mono.m3u8?token=hs06e
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Мир баскетбола 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Мир баскетбола
 http://130.193.73.10:8937/play/a04m
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Мяч
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Мяч
 http://31.210.208.171:8080/football/index.m3u8?token=+W2MSE
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Старт
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Старт
 http://31.210.208.171:8080/start/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Футбол
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Футбол
 http://93.189.224.246:52900/play/a00c/index.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Eurosport 1
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Eurosport 1
 http://stream01.vnet.am/Eurosport/tracks-v1a2/mono.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Eurosport 4K
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Eurosport 4K
 https://7pal.short.gy/eusport4k
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Extreme Sports
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Extreme Sports
 http://109.200.130.123:7537/play/a02p
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Fast&FunBox
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Fast&FunBox
 http://95.156.76.230:33001/udp/230.4.34.86:1234
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", FightBox
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",FightBox
 http://stream01.vnet.am/Fightbox/mono.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Golf Channel English
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Golf Channel English
 http://78.130.250.2:8023/play/a02q/index.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="kxl", KHL 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="kxl",KHL
 http://stream01.vnet.am/Channel_113/mono.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="kxl-hd", KHL Prime
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="kxl-hd",KHL Prime
 http://tv.streams.baikal-telecom.net:8080/KHL_HD/mpegts
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="kxl-hd", KHL Prime HD 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="kxl-hd",KHL Prime HD
 http://radio.tvs.by:8088/KHL_HD/index.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="m1global", MMA-TV
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="m1global",MMA-TV
 http://95.142.88.250/MMA-TV.com/index.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Okko Спорт
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Okko Спорт
 http://89.23.113.132/oksphd/video.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Premier Sports 1
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Premier Sports 1
 https://7pal.short.gy/prsport1
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Premier Sports 2
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Premier Sports 2
 https://7pal.short.gy/prsport2
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", QazSport 🇰🇿
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",QazSport 🇰🇿
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv_720/playlist.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Russian Extreme
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Russian Extreme
 http://195.26.83.96:7029/play/a008
-#EXTINF:-1 catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🎎|Selection Sport|🎎" tvg-id="russian-extreme-uhd", Russian Extreme UHD (Архив)
+#EXTINF:-1 catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🎎|Selection Sport|🎎" tvg-id="russian-extreme-uhd",Russian Extreme UHD (Архив)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIANEXTREMEULTRA/variant.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports 1 NZ
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports 1 NZ
 https://7pal.short.gy/skyspt1nz
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports 2 NZ 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports 2 NZ
 https://7pal.short.gy/skyspt2nz
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports 3 NZ
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports 3 NZ
 https://7pal.short.gy/skyspt3nz
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports 4 NZ
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports 4 NZ
 https://7pal.short.gy/skyspt4nz
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="sky-sports-action", Sky Sports Action / NFL
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-id="sky-sports-action",Sky Sports Action / NFL
 https://7pal.short.gy/ssportsat
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports Golf
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports Golf
 https://7pal.short.gy/ssportsgf
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports F1
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports F1
 https://7pal.short.gy/ssportsf1
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports F1 UHD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports F1 UHD
 https://7pal.short.gy/SSF1uhd
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports Football
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports Football
 https://7pal.short.gy/ssportsfb
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports Main Event
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports Main Event
 https://7pal.short.gy/skspmaine
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports News
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports News
 https://7pal.short.gy/ssportsnw
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Sky Sports Premier League
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Sky Sports Premier League
 https://7pal.short.gy/ssportspl
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport 1
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport 1
 http://185.236.229.62:9981/play/a07n
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport 1 HD 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport 1 HD
 http://178.219.128.68:64889/POLSSPORHD
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport 2
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport 2
 http://185.236.229.62:9981/play/a07q
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport 3
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport 3
 http://185.236.229.62:9981/play/a06m
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport 3 HD 
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport 3 HD
 http://178.219.128.68:64889/POLSSPORNEWSHD
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport Fight
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport Fight
 http://185.236.229.62:9981/play/a06l
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport Premium 1 Super HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport Premium 1 Super HD
 https://cdn-nvm-chicago3.lolokoko.tv/polsatsportp1.stream/chunks.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Polsat Sport Premium 2 Super HD
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Polsat Sport Premium 2 Super HD
 https://cdn-nvm-chicago3.lolokoko.tv/polsatsportp2.stream/chunks.m3u8
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", TNT Sport 1
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",TNT Sport 1
 https://7pal.short.gy/tntspts1
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", TNT Sport 2
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",TNT Sport 2
 https://7pal.short.gy/tntspts2
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", TNT Sport 3
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",TNT Sport 3
 https://7pal.short.gy/tntspts3
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", TNT Sport 4
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",TNT Sport 4
 https://7pal.short.gy/tntspts4
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎", Viju+ Sport
+#EXTINF:-1 group-title="🎎|Selection Sport|🎎",Viju+ Sport
 http://flu.ttk.mx:90/Viasat_Sport/mono.m3u8?token=hs06e
-#EXTINF:-1 tvg-logo="https://picon.pp.ua/setanta-sports.png" group-title="🎎|Selection Sport|🎎", Setanta Sports 1
+#EXTINF:-1 tvg-logo="https://picon.pp.ua/setanta-sports.png" group-title="🎎|Selection Sport|🎎",Setanta Sports 1
 https://bkm.beetv.kz/btv/live/hls/000004498.m3u8
-#EXTINF:-1 tvg-logo="https://picon.pp.ua/setanta-sports-plus.png" group-title="🎎|Selection Sport|🎎", Setanta Sports 2
+#EXTINF:-1 tvg-logo="https://picon.pp.ua/setanta-sports-plus.png" group-title="🎎|Selection Sport|🎎",Setanta Sports 2
 https://bkm.beetv.kz/btv/live/hls/000004499.m3u8
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| Super Sport 1 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| Super Sport 1 HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419071
@@ -164,10 +165,6 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257797
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257749
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS San Diego Zone 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bally_Sports_San_Diego.png/220px-Bally_Sports_San_Diego.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS San Diego Zone 2
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257747
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| SUPER SPORT 1 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| SUPER SPORT 1 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419152
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| Tring Sport News" tvg-logo="http://103.161.34.238/dreamtv/tv/TRING-SPORT.jpg" group-title="🎎|Selection Sport|🎎",|AL| Tring Sport News
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419041
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| TRING SPORT NEWS" tvg-logo="http://103.161.34.238/dreamtv/tv/TRING-SPORT.jpg" group-title="🎎|Selection Sport|🎎",|AL| TRING SPORT NEWS
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419147
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| ART SPORT 1 4K" tvg-logo="https://www.artekinofestival.com/assets/img/open_graph_image.png" group-title="🎎|Selection Sport|🎎",|AL| ART SPORT 1 4K
@@ -186,24 +183,6 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419086
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/418995
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| KUJTESA SPORT 4" tvg-logo="http://103.161.34.238/dreamtv/tv/KUJTESA.png" group-title="🎎|Selection Sport|🎎",|AL| KUJTESA SPORT 4
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419161
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| Kujtesa Sport 5 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/KUJTESA.png" group-title="🎎|Selection Sport|🎎",|AL| Kujtesa Sport 5 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419090
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| RTSH Sport FHD" tvg-logo="http://logodmtv.ddns.net/logo_plus/ALBANIA/RTSHSPORT.png" group-title="🎎|Selection Sport|🎎",|AL| RTSH Sport FHD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419020
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| SUPER SPORT 2 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| SUPER SPORT 2 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419153
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| SUPER SPORT 3 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| SUPER SPORT 3 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419154
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| SUPER SPORT 4 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| SUPER SPORT 4 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419155
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| SUPER SPORT 5 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| SUPER SPORT 5 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419156
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| SUPER SPORT 6 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| SUPER SPORT 6 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419157
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| Super Sport Kosova 2 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| Super Sport Kosova 2 HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419093
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| Super Sport News HD" tvg-logo="http://103.161.34.238/dreamtv/tv/SuperSport.jpg" group-title="🎎|Selection Sport|🎎",|AL| Super Sport News HD
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419057
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| TRING SPORT 1 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/TRING-SPORT.jpg" group-title="🎎|Selection Sport|🎎",|AL| TRING SPORT 1 HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419148
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|AL| TRING SPORT 2 HD" tvg-logo="http://103.161.34.238/dreamtv/tv/TRING-SPORT.jpg" group-title="🎎|Selection Sport|🎎",|AL| TRING SPORT 2 HD
@@ -216,7 +195,7 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/419151
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/455295
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|US| NESN PLUS VIP" tvg-logo="https://yt3.googleusercontent.com/_63gsFJdozMxI35B8rfuxxiMYuR3cvx_4_4MDwcS116MBhh5KyWIypyhkUR-0q8pnhBgZhqh=s900-c-k-c0x00ffffff-no-rj" group-title="🎎|Selection Sport|🎎",|US| NESN PLUS VIP
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/455294
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US |  GLORY KICKBOXING" tvg-logo="https://www.directv.com/db_photos/showcards/v5/AllPhotos/12141284/p12141284_b_v5_aa.jpg" group-title="🎎|Selection Sport|🎎",| US |  GLORY KICKBOXING
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US |  GLORY KICKBOXING" tvg-logo="https://www.directv.com/db_photos/showcards/v5/AllPhotos/12141284/p12141284_b_v5_aa.jpg" group-title="🎎|Selection Sport|🎎",| US | GLORY KICKBOXING
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/344976
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | WWE NETWORK HD" tvg-logo="https://www.lyngsat.com/logo/tv/ww/world_wrestling_entertainment.png" group-title="🎎|Selection Sport|🎎",| US | WWE NETWORK HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/337935
@@ -232,11 +211,11 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/252099
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/252104
 #EXTINF:-1 tvg-id="espndeportes.us" tvg-name="|US| ESPN DEPORTES HD" tvg-logo="https://www.lyngsat.com/logo/tv/ee/espn_deportes.png" group-title="🎎|Selection Sport|🎎",|US| ESPN DEPORTES HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117080
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|US|  ESPN SEC NETWORK HD" tvg-logo="https://www.lyngsat.com/logo/tv/ee/espn_sec_network_us.png" group-title="🎎|Selection Sport|🎎",|US|  ESPN SEC NETWORK HD
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|US|  ESPN SEC NETWORK HD" tvg-logo="https://www.lyngsat.com/logo/tv/ee/espn_sec_network_us.png" group-title="🎎|Selection Sport|🎎",|US| ESPN SEC NETWORK HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117084
 #EXTINF:-1 tvg-id="Brazzers TV Adult" tvg-name="|US| ESPN SEC+ NETWORK HD" tvg-logo="https://www.lyngsat.com/logo/tv/ee/espn_sec_network_us.png" group-title="🎎|Selection Sport|🎎",|US| ESPN SEC+ NETWORK HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117082
-#EXTINF:-1 tvg-id="The.Longhorn.Network.HDTV.(LONG).us" tvg-name="|US| ESPN LONGHORM NETWORK  HD" tvg-logo="https://www.lyngsat.com/logo/tv/ee/espn_longhorn_network_us.png" group-title="🎎|Selection Sport|🎎",|US| ESPN LONGHORM NETWORK  HD
+#EXTINF:-1 tvg-id="The.Longhorn.Network.HDTV.(LONG).us" tvg-name="|US| ESPN LONGHORM NETWORK  HD" tvg-logo="https://www.lyngsat.com/logo/tv/ee/espn_longhorn_network_us.png" group-title="🎎|Selection Sport|🎎",|US| ESPN LONGHORM NETWORK HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117081
 #EXTINF:-1 tvg-id="ACC.Network.HDTV.(ACCN).us" tvg-name="|USA| ESPN ACC NETWORK BK" tvg-logo="https://www.lyngsat.com/logo/tv/aa/acc-network-us.png" group-title="🎎|Selection Sport|🎎",|USA| ESPN ACC NETWORK BK
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117070
@@ -256,7 +235,7 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117078
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/117079
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | SPORTSNET NEW YORK HD" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sportsnet_new_york.png" group-title="🎎|Selection Sport|🎎",| US | SPORTSNET NEW YORK HD
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/252452
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|US|  MUTV" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mutv-uk.svg" group-title="🎎|Selection Sport|🎎",|US|  MUTV
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="|US|  MUTV" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mutv-uk.svg" group-title="🎎|Selection Sport|🎎",|US| MUTV
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/252247
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BARSTOOL SPORTS" tvg-logo="https://i.ibb.co/85h0jDD/output-onlinepngtools-15.png" group-title="🎎|Selection Sport|🎎",| US | BARSTOOL SPORTS
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/252073
@@ -340,7 +319,7 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257921
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257920
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southwest (D)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southwest (D)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257919
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southwest  (Feed 3) (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southwest  (Feed 3) (SP)
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southwest  (Feed 3) (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southwest (Feed 3) (SP)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257918
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southeast Plus" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southeast Plus
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257917
@@ -366,8 +345,6 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257908
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257907
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS San Diego" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-san-diego-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS San Diego
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257906
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Plus Dallas Local Sports (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Plus Dallas Local Sports (SP)
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257905
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Ohio Zone 1 HD (SP)" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bally-sport-ohio-plus-2532.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Ohio Zone 1 HD (SP)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257904
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Ohio Zone 1 Alt HD (SP)" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bally-sport-ohio-plus-2532.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Ohio Zone 1 Alt HD (SP)
@@ -414,7 +391,7 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257884
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257883
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Midwest" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-midwest-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Midwest
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257882
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Midwest  St. Louis" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-midwest-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Midwest  St. Louis
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Midwest  St. Louis" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-midwest-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Midwest St. Louis
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257881
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Kansas City Plus" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-kansas-city-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Kansas City Plus
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257880
@@ -462,12 +439,8 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257860
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257859
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Detroit Plus (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-detroit-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Detroit Plus (SP)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257858
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Indiana With Cards" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Bally_Sports_Indiana.png/220px-Bally_Sports_Indiana.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Indiana With Cards
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257857
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Ohio 2" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-ohio-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Ohio 2
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257856
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS San Diego Zone 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bally_Sports_San_Diego.png/220px-Bally_Sports_San_Diego.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS San Diego Zone 2
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257855
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Arizona" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-arizona-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Arizona
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257854
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS West (San Diego) (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-west-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS West (San Diego) (SP)
@@ -556,7 +529,7 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257813
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257812
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southwest (D)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southwest (D)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257811
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southwest  (Feed 3) (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southwest  (Feed 3) (SP)
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southwest  (Feed 3) (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southwest (Feed 3) (SP)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257810
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Southeast Plus" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-southeast-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Southeast Plus
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257809
@@ -582,8 +555,6 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257800
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257799
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS San Diego" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-san-diego-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS San Diego
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257798
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Plus Dallas Local Sports (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Plus Dallas Local Sports (SP)
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257797
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Ohio Zone 1 HD (SP)" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bally-sport-ohio-plus-2532.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Ohio Zone 1 HD (SP)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257796
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Ohio Zone 1 Alt HD (SP)" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-bally-sport-ohio-plus-2532.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Ohio Zone 1 Alt HD (SP)
@@ -630,7 +601,7 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257776
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257775
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Midwest" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-midwest-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Midwest
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257774
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Midwest  St. Louis" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-midwest-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Midwest  St. Louis
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Midwest  St. Louis" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-midwest-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Midwest St. Louis
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257773
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Kansas City Plus" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-kansas-city-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Kansas City Plus
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257772
@@ -678,12 +649,8 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257752
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257751
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Detroit Plus (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-detroit-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Detroit Plus (SP)
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257750
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Indiana With Cards" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Bally_Sports_Indiana.png/220px-Bally_Sports_Indiana.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Indiana With Cards
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257749
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Ohio 2" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-ohio-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Ohio 2
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257748
-#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS San Diego Zone 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bally_Sports_San_Diego.png/220px-Bally_Sports_San_Diego.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS San Diego Zone 2
-http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257747
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS Arizona" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-arizona-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS Arizona
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257746
 #EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="| US | BALLY SPORTS West (San Diego) (SP)" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bally-sports-west-us.png" group-title="🎎|Selection Sport|🎎",| US | BALLY SPORTS West (San Diego) (SP)
@@ -714,57 +681,29 @@ http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257734
 http://m3u.sea-iptv.com:80/2y0n4ctfd7/l34by32i/257733
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Action HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/312
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Action HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/312
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Cricket HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/310
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Cricket HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/310
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Football HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/307
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Football HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/307
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Golf HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/306
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Golf HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/306
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports GrandStand HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/305
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports GrandStand HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/305
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports La Liga HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/304
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports La Liga HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/304
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Maximo HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/303
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Maximo HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/303
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports MotorSport HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/302
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports MotorSport HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/302
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Premier League HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/300
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Premier League HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/300
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports PSL HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/317
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports PSL HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/317
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Tennis HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/313
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Tennis HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/313
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Variety 1 HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/314
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Variety 1 HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/314
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Variety 2 HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/315
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Variety 2 HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/315
-#EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Variety 3 HD 1080p
-http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/316
 #EXTINF:-1 group-title="🎎|Selection Sport|🎎" tvg-logo="https://i.postimg.cc/yNCTVtBG/SUPERSPORT.png" ,SuperSports Variety 3 HD 1080p
 http://185.180.223.89:25461/sfojuve@gmail.com/Qcm5Rje9/316

@@ -20,19 +20,17 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
     
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
-          python-version: 3.x
+          python-version: '3.10'
 
       - name: Install dependencies
         run: |
              python -m pip install --upgrade pip
-             pip install selenium requests futures eventlet
-             pip install tqdm
-             pip3 install -r requirements.txt
+             pip install -r requirements.txt
          
       #- name: Run Check IPTV link
       #  run: python ${{ github.workspace }}/Sport_check.py
@@ -50,16 +48,16 @@ jobs:
           # git commit *.txt -m "Add generated file"
           # git commit *.m3u -m "Add generated file"
           # git pull --rebase
-          # git push -f
+          # git push
           # git add -A
           
           #-------***--------
           #git add S_check.m3u
-          git add Sport.txt
+          git add translate_chinese.txt translate_english.txt
           #-------***--------
           
           git commit -m "$(TZ=Asia/Ho_Chi_Minh date +'%Y-%m-%d %H:%M:%S') ：Collect"
           # git pull --rebase
           # git branch -D main
           # git branch -m main
-          git push -f
+          git push

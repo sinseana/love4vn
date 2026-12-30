@@ -749,14 +749,6 @@ async def main_async():
 
 def main():
     try:
-        # Kiểm tra và cài đặt pytz nếu cần
-        try:
-            import pytz
-        except ImportError:
-            import subprocess
-            subprocess.check_call([sys.executable, "-m", "pip", "install", "pytz"])
-            import pytz
-
         asyncio.run(main_async())
     except KeyboardInterrupt:
         print("\n🛑 Đã dừng chương trình")

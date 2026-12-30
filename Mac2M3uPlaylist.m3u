@@ -85,7 +85,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=7537&exte
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=48899&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/kanal7avrupa.png" group-title="TR - ULUSAL ⁴ᵏ",(TR) Kanal 7 Avrupa 4K
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=2950&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/turkey.png" group-title="TR - ULUSAL ⁴ᵏ",✦✦✦ TR  ULUSAL HD ✦✦✦
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/turkey.png" group-title="TR - ULUSAL ⁴ᵏ",✦✦✦ TR ULUSAL HD ✦✦✦
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=1436&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/TVLOGOLAR/Turkiye/trt1_hd.png" group-title="TR - ULUSAL ⁴ᵏ",(TR) Trt 1 HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=2837&extension=ts
@@ -305,7 +305,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=129525&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=48946&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/turk_bayragi_02_tam35blog.gif" group-title="TR - HABER",(TR) Flash TV 4K
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=120304&extension=ts
-#EXTINF:-1 tvg-logo="/tv-logos/tvnett___250x150.png" group-title="TR - HABER",(TR) TV Net  4K
+#EXTINF:-1 tvg-logo="/tv-logos/tvnett___250x150.png" group-title="TR - HABER",(TR) TV Net 4K
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=2804&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/ntvtr.png" group-title="TR - HABER",(TR) NTV 4K
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=2894&extension=ts
@@ -537,7 +537,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=96900&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=97472&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/XPANIMASYONN.jpg" group-title="TR - ÇOCUK",(TR) Kukuli
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183216&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/XPANIMASYONN.jpg" group-title="TR - ÇOCUK",(TR)  İbi HD
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/XPANIMASYONN.jpg" group-title="TR - ÇOCUK",(TR) İbi HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=96990&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/XPANIMASYONN.jpg" group-title="TR - ÇOCUK",(TR) Can
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183214&extension=ts
@@ -697,9 +697,9 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184267&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184268&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Yerli Komedi 5
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=191843&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴  Recep Ivedik 1
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Recep Ivedik 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=61192&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴  Recep Ivedik 2
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Recep Ivedik 2
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184448&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Konusanlar 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184000&extension=ts
@@ -741,7 +741,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=152032&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=180002&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YERLI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Taff Pictures Sinema
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=176481&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YEŞİLÇAM ⁷-²⁴",(TR) ⁷-²⁴  Yeşilçam 4K ᵘˡᵗʳᵃ 1
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YEŞİLÇAM ⁷-²⁴",(TR) ⁷-²⁴ Yeşilçam 4K ᵘˡᵗʳᵃ 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=186451&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YEŞİLÇAM ⁷-²⁴",(TR) ⁷-²⁴ Yeşilçam 4K ᵘˡᵗʳᵃ 2
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=187282&extension=ts
@@ -937,7 +937,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182742&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182702&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YABANCI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ AL Pacino
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=91054&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YABANCI SINEMA ⁷-²⁴",(TR) ⁷-²⁴  Aamir Khan
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YABANCI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Aamir Khan
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=186729&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="TR - YABANCI SINEMA ⁷-²⁴",(TR) ⁷-²⁴ Rambo
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=186380&extension=ts
@@ -1375,7 +1375,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=165218&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=78275&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/omroepflevoland.png" group-title="NL - REGIONAAL",(NL) Omroep Venlo
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=78271&extension=ts
-#EXTINF:-1 tvg-logo="http://185.63.253.29/darklogo/DarkTVLogo/Logolar/OmroepVenray.png" group-title="NL - REGIONAAL",(NL)  Omroep Venray
+#EXTINF:-1 tvg-logo="http://185.63.253.29/darklogo/DarkTVLogo/Logolar/OmroepVenray.png" group-title="NL - REGIONAAL",(NL) Omroep Venray
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=78272&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/omropfryslan.png" group-title="NL - REGIONAAL",(NL) Omrop Fryslan
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=3139&extension=ts
@@ -1445,7 +1445,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=186593&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=186595&extension=ts
 #EXTINF:-1 tvg-logo="http://185.63.253.29/darklogo/DarkTVLogo/Logolar/rakuten.png" group-title="NL - CINEMA",(NL) Rakuten Top Films 4K
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=186594&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Devbox VIP 1
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Devbox VIP 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182648&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Devbox VIP 2
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=187303&extension=ts
@@ -1465,19 +1465,19 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=189330&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=189331&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Devbox VIP 10
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=189332&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 1
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182041&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 2
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 2
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182055&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 3
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 3
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182261&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 4
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 4
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182263&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 5
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 5
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182264&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 6
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 6
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=187289&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Bioscoop 7
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 7
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=187290&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Bioscoop 8
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=187291&extension=ts
@@ -1521,7 +1521,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182172&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182173&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Horror 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182268&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Horror 2
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Horror 2
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182175&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Horror 3
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182174&extension=ts
@@ -1549,13 +1549,13 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182266&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182267&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Amazon prime 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182624&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Al Pacino
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Al Pacino
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182166&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Angelina Jolie
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Angelina Jolie
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=185276&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Jason Statham
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Jason Statham
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182165&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Mark Wahlberg
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Mark Wahlberg
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182164&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Sylvester Stallone
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182644&extension=ts
@@ -1563,7 +1563,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182644&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182645&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Ip Man
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182095&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴  Batman
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Batman
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182162&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="NL - DEV SELECT ⁷-²⁴",(NL) ⁷-²⁴ Cabaret
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=182170&extension=ts
@@ -2047,7 +2047,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184052&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184050&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="DE - REGIONAL",(DE) allgäu.tv
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184049&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="DE - REGIONAL",(DE) a.tv 
+#EXTINF:-1 tvg-logo="" group-title="DE - REGIONAL",(DE) a.tv
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184048&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/daserstehd.png" group-title="DE - DEUTSCHLAND ᵘˡᵗʳᵃ",(DE)⚡️Das Erste ᵘˡᵗʳᵃ
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184023&extension=ts
@@ -3557,7 +3557,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=38337&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=38439&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/skyitunohd.png" group-title="UK - ENGLISH",(UK) Sky One
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=38214&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/bb/bbc_parliament.png" group-title="UK - ENGLISH",(UK)  BBC Parliament
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/bb/bbc_parliament.png" group-title="UK - ENGLISH",(UK) BBC Parliament
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=113983&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cbsaction.png" group-title="UK - CINEMA",(UK) CBS Action 4K+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=38271&extension=ts
@@ -3769,7 +3769,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=162671&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=162670&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="ES : DEPORTE",(ES) Dazn 3 FHD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=162669&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="ES : DEPORTE",(ES) Dazn 4 FHD
+#EXTINF:-1 tvg-logo="" group-title="ES : DEPORTE",(ES) Dazn 4 FHD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=162668&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="ES : DEPORTE",(ES) Bein Sports LaLiga HD 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=162667&extension=ts
@@ -3925,9 +3925,9 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=47337&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=128780&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="USA : SPORTS",(US) NFL RedZone HD+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=128779&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-states-of-america.png" group-title="USA : SPORTS",(US)  ESPN 1 HD+
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-states-of-america.png" group-title="USA : SPORTS",(US) ESPN 1 HD+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=47334&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-states-of-america.png" group-title="USA : SPORTS",(US)  ESPN 3 HD+
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-states-of-america.png" group-title="USA : SPORTS",(US) ESPN 3 HD+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=47335&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-states-of-america.png" group-title="USA : SPORTS",(US) AFN Sport
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=47329&extension=ts
@@ -4407,45 +4407,45 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=51389&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=51388&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/4sevenhd.png" group-title="PL - POLSKA",(PL) TV4 4K+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=42944&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN MOTO
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN MOTO
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188120&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN PETROL
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN PETROL
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188119&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN CZAS NA ŚLUB
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN CZAS NA ŚLUB
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188118&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN KRYMINALNIE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN KRYMINALNIE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188117&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN KULINARNE PODRÓŻE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN KULINARNE PODRÓŻE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188116&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN KULTOWE SERIALE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN KULTOWE SERIALE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188115&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN MILIONERZY
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN MILIONERZY
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188114&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN MOMENTY PRAWDY
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN MOMENTY PRAWDY
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188113&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN PORA NA SHOW
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN PORA NA SHOW
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188112&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN PRAWO I ŻYCIE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN PRAWO I ŻYCIE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188111&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN RAJSKA MIŁOŚĆ
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN RAJSKA MIŁOŚĆ
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188110&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN REWOLUCJE W KUCHNI
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN REWOLUCJE W KUCHNI
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188109&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN SERIALE O KOBIETACH
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN SERIALE O KOBIETACH
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188108&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN SZKOŁA ŻYCIA
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN SZKOŁA ŻYCIA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188107&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN SZPITALNE HISTORIE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN SZPITALNE HISTORIE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188106&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN TALK SHOW
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN TALK SHOW
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188105&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN TELENOWELE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN TELENOWELE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188104&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN USTERKA
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN USTERKA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188103&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN W DOMU
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN W DOMU
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188102&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL)  TVN ŻYCIE JAK W BAJCE
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/logo/Logolar/tvnhd.png" group-title="PL - TVN MIX",(PL) TVN ŻYCIE JAK W BAJCE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=188101&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/babytv.png" group-title="PL - KIDS",(PL) Baby TV [Multi-Audio]
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=43039&extension=ts
@@ -4969,7 +4969,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=53523&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=53524&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/finland.png" group-title="FI : FINLAND",(FI) Nelonen
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=53525&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/finland.png" group-title="FI : FINLAND",(FI) SF-Kanalen  [Multi-Sub]
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/finland.png" group-title="FI : FINLAND",(FI) SF-Kanalen [Multi-Sub]
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=53545&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/finland.png" group-title="FI : FINLAND",(FI) SUB
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=53526&extension=ts
@@ -5769,7 +5769,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=49993&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=49994&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/sportklub.png" group-title="EXYU : SPORT",(ExYu) SportKlub 6
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=49995&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="EXYU : SPORT",(ExYu)  HNTV
+#EXTINF:-1 tvg-logo="" group-title="EXYU : SPORT",(ExYu) HNTV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=118224&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/arenasport1hd.png" group-title="EXYU : SPORT",(HR) Arena Sport 1 HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=39557&extension=ts
@@ -5899,7 +5899,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=167600&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=167599&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="AR : EGYPT",(AR) AL HAYAT DRAMA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=167598&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="AR : EGYPT",(AR)  PANORAMA FM 4K
+#EXTINF:-1 tvg-logo="" group-title="AR : EGYPT",(AR) PANORAMA FM 4K
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=167597&extension=ts
 #EXTINF:-1 tvg-logo="" group-title="AR : EGYPT",(AR) PANORAMA FOOD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=167596&extension=ts
@@ -6475,7 +6475,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=106171&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=106170&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-arab-emirates.png" group-title="AR : EGYPT",(TN) Watania 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=106167&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/aa/aden_tv_ye.png" group-title="AR : ARABIC",(AR)  Aden TV
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/aa/aden_tv_ye.png" group-title="AR : ARABIC",(AR) Aden TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=106133&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/aa/alyaum-channel-sy.png" group-title="AR : ARABIC",(AR) Alyaum Channel
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=106126&extension=ts
@@ -6761,7 +6761,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=152999&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=152998&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-arab-emirates.png" group-title="AR : MAROCCO",(AR) TV5 Monde Style HEVC
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=152997&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="AR : MAROCCO",✦✦✦ AR| MOROCCO TNT  ✦✦✦
+#EXTINF:-1 tvg-logo="" group-title="AR : MAROCCO",✦✦✦ AR| MOROCCO TNT ✦✦✦
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=152996&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/united-arab-emirates.png" group-title="AR : MAROCCO",(AR) Tnt 2M
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=152995&extension=ts
@@ -7287,7 +7287,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=7851&exte
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=7871&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/aa/ava-entertainment-iq.png" group-title="KU : KURDISH",(KU) Ava Entertainment
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=103877&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/ss/speda-channel-iq.png" group-title="KU : KURDISH",(KU)  Speda Channel 4K+
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/lyngsat/tv/ss/speda-channel-iq.png" group-title="KU : KURDISH",(KU) Speda Channel 4K+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=105214&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/Darkmovie1.png" group-title="KU : KURDISH",(KU) Kurtce Mix 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=184579&extension=ts
@@ -7389,365 +7389,365 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=39956&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=39955&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/flag-india.png" group-title="İN : BHAARAT",(IN) B4U Kadak
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=40038&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 8XM 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 8XM
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183811&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 9X Jalwa 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 9X Jalwa
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183810&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 24 CHANNEL VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 24 CHANNEL VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183809&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ZAIQA 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ZAIQA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183808&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Waseeb TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Waseeb TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183807&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) VENUS TV UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) VENUS TV UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183806&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) VELAYAT TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) VELAYAT TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183805&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TV99 UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TV99 UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183804&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) URDU 1 EUROPE 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) URDU 1 EUROPE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183803&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) URDU 1 VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) URDU 1 VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183802&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Urdu 1 HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Urdu 1 HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183801&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) UK 44 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) UK 44
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183800&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TV One Global 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TV One Global
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183799&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TV ONE 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TV ONE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183798&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TORONTO 360 HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TORONTO 360 HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183797&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TAG TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TAG TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183796&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Such TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Such TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183795&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Star Lite 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Star Lite
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183794&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Stage Drama 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Stage Drama
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183793&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) STAR ASIA NEWS 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) STAR ASIA NEWS
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183792&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SINDH TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SINDH TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183791&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SINDH TV News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SINDH TV News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183790&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SEE TV HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SEE TV HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183789&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Samaa TV UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Samaa TV UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183788&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SAMAA TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SAMAA TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183787&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SEE TV HD VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) SEE TV HD VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183786&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Roze TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Roze TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183785&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ROHI TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ROHI TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183784&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) RAAVI TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) RAAVI TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183783&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Quran TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Quran TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183782&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) QAIM TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) QAIM TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183781&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PLAY TV VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PLAY TV VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183780&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PASHTO 1 VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PASHTO 1 VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183779&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Phasto 1 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Phasto 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183778&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Paigham 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Paigham
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183777&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PUNJAB TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PUNJAB TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183776&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PUBLIC NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PUBLIC NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183775&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PUBLIC NEWS 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PUBLIC NEWS
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183774&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV World 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV World
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183773&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV Prime 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV Prime
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183772&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183771&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV NATIONAL 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV NATIONAL
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183770&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV Home 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV Home
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183769&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV GLOBAL 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV GLOBAL
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183768&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) POP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) POP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183767&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TEN SPORTS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TEN SPORTS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183766&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TEN SPORTS 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) TEN SPORTS
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183765&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) STAR SPORTS TAMIL VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) STAR SPORTS TAMIL VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183764&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV SPORTS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV SPORTS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183763&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV Sports 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PTV Sports
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183762&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) A Sports 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) A Sports
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183761&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PLAY ENTERTAINMENT 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PLAY ENTERTAINMENT
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183760&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PEACE TV URDU 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PEACE TV URDU
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183759&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PEACE TV ENG 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PEACE TV ENG
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183758&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PAIGHAM TV PUSHTO 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PAIGHAM TV PUSHTO
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183757&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PAIGHAM PASHTO 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PAIGHAM PASHTO
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183756&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PAIGHAM TV URDU 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) PAIGHAM TV URDU
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183755&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NOOR TV UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NOOR TV UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183754&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NICK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NICK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183753&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEXT TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEXT TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183752&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEO NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEO NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183751&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEO NEWS HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEO NEWS HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183750&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) News One 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) News One
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183749&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEWS 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEWS
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183748&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Metro ONE 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Metro ONE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183747&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Mehran TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Mehran TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183746&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MTA TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MTA TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183745&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MEEM TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MEEM TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183744&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MASHRIQ TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MASHRIQ TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183743&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MASALA TV UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MASALA TV UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183742&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MINHAJ TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MINHAJ TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183741&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MADANI TV UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) MADANI TV UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183740&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Madani 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Madani
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183739&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) LAHORE NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) LAHORE NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183738&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Lahore News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Lahore News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183737&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) LAHORE RANG 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) LAHORE RANG
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183736&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Khyber News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Khyber News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183735&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KAY 2 VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KAY 2 VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183734&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Kay 2 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Kay 2
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183733&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KTN TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KTN TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183732&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KOHENOOR 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KOHENOOR
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183731&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KID ZONE Plus 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KID ZONE Plus
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183730&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KHYBER TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) KHYBER TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183729&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) JALWA 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) JALWA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183728&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ISLAM CHANNEL URDU 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ISLAM CHANNEL URDU
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183727&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HBO 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HBO
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183726&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hidayat 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hidayat
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183725&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Health TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Health TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183724&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hadi 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hadi
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183723&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum Sitaray 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum Sitaray
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183722&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM MASALA VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM MASALA VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183721&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum Masala 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum Masala
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183720&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUMRAAZ TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUMRAAZ TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183719&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183718&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM NEWS HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM NEWS HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183717&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM TV EUROPE 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM TV EUROPE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183716&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum World 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum World
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183715&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM TV HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) HUM TV HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183714&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Hum TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183713&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Super HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Super HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183712&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Kahani HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Kahani HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183711&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Entt 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Entt
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183710&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO SUPER VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO SUPER VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183709&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TV UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TV UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183708&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183707&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO KAHANI VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO KAHANI VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183706&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO KAHANI EUROPE 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO KAHANI EUROPE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183705&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO NEWS UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO NEWS UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183704&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183703&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183702&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TEZZ UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TEZZ UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183701&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TEZZ VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO TEZZ VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183700&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Tez 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Geo Tez
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183699&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO ENTERTAINMENT VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GEO ENTERTAINMENT VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183698&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMMAX VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMMAX VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183697&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMAZIA VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMAZIA VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183696&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMASIA 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMASIA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183695&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMAX 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMAX
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183694&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMWORLD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMWORLD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183693&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMWORLD VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) FILMWORLD VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183692&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Express Entertinment 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Express Entertinment
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183691&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) EXPRESS ENT VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) EXPRESS ENT VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183690&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) EXPRESS NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) EXPRESS NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183689&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Express News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Express News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183688&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) EAWAZ TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) EAWAZ TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183687&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Dawn News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Dawn News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183686&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GNN NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GNN NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183685&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) DIN NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) DIN NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183684&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Din News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Din News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183683&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) DESI TV USA 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) DESI TV USA
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183682&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) DUNIYA NEWS UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) DUNIYA NEWS UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183681&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Dunya 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Dunya
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183680&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) CARTOON NETWORK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) CARTOON NETWORK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183679&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Channel 24 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Channel 24
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183678&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GNN 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) GNN
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183677&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Channel 5 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Channel 5
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183676&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Capital TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Capital TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183675&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) City42 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) City42
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183674&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) CITY 41 NEWS 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) CITY 41 NEWS
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183673&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BUSINESS PLUS 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BUSINESS PLUS
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183672&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BOL NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BOL NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183671&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Bol News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Bol News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183670&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BOL ENTERTIANMENT VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BOL ENTERTIANMENT VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183669&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BOL ENTERTAINMENT 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) BOL ENTERTAINMENT
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183668&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Abbtak News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Abbtak News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183667&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AHLULBAYT TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AHLULBAYT TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183666&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AHLEBAIT TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AHLEBAIT TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183665&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AVT KHYBER NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AVT KHYBER NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183664&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AVT KHYBER VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AVT KHYBER VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183663&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AVT Khyber 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AVT Khyber
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183662&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ATV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ATV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183661&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Awaz TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Awaz TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183660&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARUJ TV 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARUJ TV
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183659&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) APNA Channel 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) APNA Channel
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183658&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) APLUS EUROPE 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) APLUS EUROPE
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183657&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) APLUS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) APLUS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183656&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) A Plus 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) A Plus
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183655&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ABB TAK VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ABB TAK VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183654&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAP News HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAP News HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183653&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) A1 (AJJ NEWS UK) 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) A1 (AJJ NEWS UK)
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183652&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAJ NEWS VIP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAJ NEWS VIP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183651&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAJ News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAJ News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183650&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAJ ENTERTAINMENT 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) AAJ ENTERTAINMENT
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183649&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Zauq 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Zauq
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183648&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Musik 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Musik
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183647&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEW VISION (ARY NEWS UK) 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) NEW VISION (ARY NEWS UK)
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183646&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY NEWS WORLD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY NEWS WORLD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183645&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary News ZAP 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary News ZAP
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183644&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY News HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY News HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183643&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY Qtv 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY Qtv
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183642&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Zindagi HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Zindagi HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183641&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY Zindagi 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY Zindagi
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183640&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY FAMILY UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY FAMILY UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183639&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY DIGITAL WORLD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) ARY DIGITAL WORLD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183638&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Digital HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) Ary Digital HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183637&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 92 News HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 92 News HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183636&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 92 News FHD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 92 News FHD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183635&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 92 NEWS UK 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 92 NEWS UK
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183634&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 24 News 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 24 News
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183633&extension=ts
-#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 7 NEWS HD 
+#EXTINF:-1 tvg-logo="" group-title="PK : PAAKİSTAN",(PK) 7 NEWS HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=183632&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG : BÜLGARIYA",(BG) BNT 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56163&extension=ts
@@ -7889,7 +7889,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=129243&ex
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56278&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - SPORT",(BG) Auto Motor Sport 4K+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56152&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - SPORT",(BG)  Sport+ 4K+
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - SPORT",(BG) Sport+ 4K+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56270&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - SPORT",(BG) FightBox 4K+
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56208&extension=ts
@@ -7985,7 +7985,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56245&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56276&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - DOKUMENTALEN & REALNOST",(BG) Hobby Lov
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56227&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - DOKUMENTALEN & REALNOST",(BG)  Viasat Nature & History
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG - DOKUMENTALEN & REALNOST",(BG) Viasat Nature & History
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=56289&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/bayrakbulgar.jpg" group-title="BG : BÜLGARIYA",(BG) Телевизия Евроком HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=187159&extension=ts
@@ -8249,7 +8249,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=55934&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=55947&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/rusyabayrak.jpg" group-title="RUS - ROSSIYA",(RU) Shanson TV HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=55823&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/rusyabayrak.jpg" group-title="RUS - ROSSIYA",(RU) SONY  HD
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/rusyabayrak.jpg" group-title="RUS - ROSSIYA",(RU) SONY HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=55820&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/rusyabayrak.jpg" group-title="RUS - ROSSIYA",(RU) SONY SCI-FI HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=55824&extension=ts
@@ -9719,7 +9719,7 @@ http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=45785&ext
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=45787&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/eurosport1hd.png" group-title="GR - GREECE",(GR) Eurosport 1 HD
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=34527&extension=ts
-#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/greece.png" group-title="GR - GREECE",✦✦✦ GR CINEMA  ✦✦✦
+#EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/Flag/greece.png" group-title="GR - GREECE",✦✦✦ GR CINEMA ✦✦✦
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=34503&extension=ts
 #EXTINF:-1 tvg-logo="http://62.210.222.188/MOVIE/darklogo/DarkTVLogo/Logolar/cosmotegrcinema1hd.png" group-title="GR - GREECE",(GR) Cosmote Cinema 1
 http://saray68.darktv.nl/c//play/live.php?mac=00:1A:79:04:0F:AD&stream=34497&extension=ts

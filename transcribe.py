@@ -20,15 +20,13 @@ def my_translate(in_text, from_lang='zh-cn', to_lang='en'):
 
 
 def main(args):
-    # src_chinese_file = args.src_ch
-    # src_english_file = args.src_en
-    src_chinese_file = "Sport.m3u"
-    src_english_file = "Sporten.m3u"
+    src_chinese_file = args.src_ch or "Sport.m3u"
+    src_english_file = args.src_en
 
-    if src_chinese_file is None or not os.path.exists(src_chinese_file):
-        raise Exception("There is no source file.")
+    if not os.path.exists(src_chinese_file):
+        raise FileNotFoundError(f"Source file not found: {src_chinese_file}")
     if src_english_file is not None and not os.path.exists(src_english_file):
-        raise Exception("There is no target file.")
+        raise FileNotFoundError(f"Target file not found: {src_english_file}")
 
     new_chinese_file = 'translate_chinese.txt'
     new_english_file = 'translate_english.txt'
