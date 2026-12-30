@@ -32,5 +32,8 @@
 - `Xtreamlist2M3u.py` — Xtream 列表转 M3U（替代原 `.py0` / `_00` / `_Backup` / `_backup2` 备份）
 - `Xtream2M3u.py`, `Xtream.py`, `Mac2M3u.py`, `maclist.py`, `M3U_list.py`, `fstv.py`, `transcribe.py` — 其余专用工具
 
+### 详细使用说明
+完整参数、示例与工作流说明见 [USAGE.md](USAGE.md)。
+
 ### 依赖
 `pip install -r requirements.txt`

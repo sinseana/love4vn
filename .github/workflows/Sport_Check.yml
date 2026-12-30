@@ -5,7 +5,7 @@ on:
       PLAYLIST_URL:
         description: 'URL of the playlist to check'
         required: true
-        default: 'https://raw.githubusercontent.com/Love4vn/love4vn/refs/heads/main/Grab_VTV.m3u'
+        default: 'https://raw.githubusercontent.com/sinseana/love4vn/refs/heads/main/VTV.m3u'
       NUM_THREADS:
         description: 'Number of threads to use'
         type: number
