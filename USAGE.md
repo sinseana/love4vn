@@ -85,14 +85,26 @@ python playlist_check.py -i Sports_Playlist.m3u -o checked.m3u --url-timeout 5 -
 | `IPTV_checker.py` | 高级流检测（重试、地区限制、代理测速、截图、码率、分辨率筛选） | `python IPTV_checker.py output.m3u --filter-min-res 720p --output-playlist output.m3u`；`python IPTV_checker.py -h` 查看全部参数 |
 | `Xtreamlist2M3u.py` | 读取 `Xtream_List.txt` 生成 `Xtreamlist_Sports_All.m3u`（已修复运行时自动 `pip install pytz` 的问题） | 编辑 `Xtream_List.txt` 后直接 `python Xtreamlist2M3u.py` |
 | `Xtream2M3u.py` | 单个 Xtream `get.php` / `player_api.php` 链接转 M3U，输出 `Mac2M3uPlaylist.m3u` 与 `Mac2M3uPlaylist_SPORT.m3u` | 在脚本中修改 `url_input` 后运行 `python Xtream2M3u.py` |
-| `Mac2M3u.py` | 读取 `Mac_List.txt` 将 MAG MAC 面板转换为 Xtream/M3U，输出 `Mac2Xtream.txt` 与 `Mac2M3uPlaylist.m3u` | 维护 `Mac_List.txt` 后运行 `python Mac2M3u.py` |
+| `Mac2M3u.py` | 读取 `Mac_List.txt` 将 MAG MAC 面板转换为 Xtream/M3U，运行时生成 `Mac2Xtream.txt`（已加入 `.gitignore`）与 `Mac2M3uPlaylist.m3u` | 维护 `Mac_List.txt` 后运行 `python Mac2M3u.py` |
 | `maclist.py` | 通过 MAG 门户获取频道列表，输出 `Mac2M3uPlaylist.m3u` | 填写面板地址与 MAC 后运行 `python maclist.py` |
 | `M3U_list.py` | 从多个 EPG / 公开源汇总生成 `output.m3u` | `python M3U_list.py` |
 | `transcribe.py` | 将中文频道名逐行翻译为英文，输出 `translate_chinese.txt` / `translate_english.txt` | `python transcribe.py --src_ch Sport.m3u`（不再强制要求 `Sporten.m3u` 存在） |
 | `fstv.py` | 抓取并生成 `FSTV24.m3u8`（需 `playwright`、`beautifulsoup4`） | `python fstv.py` |
 | `Xtream.py` | 批量探测内置 Xtream 面板列表 | `python Xtream.py` |
 
-`Xtream_List.txt`、`Mac_List.txt`、`Mac2Xtream.txt`、`proxy_list.txt` 为各工具的输入/配置文件，按需编辑其中的地址与凭据后再运行。
+`Xtream_List.txt`、`Mac_List.txt`、`proxy_list.txt` 为各工具的输入/配置文件，按需编辑其中的地址与凭据后再运行。运行 `Mac2M3u.py` 生成的 `Mac2Xtream.txt` 属于临时报告，已加入 `.gitignore`。
+
+### Xtream / Stalker 凭据有效性校验（2026-12-30）
+
+通过 Xtream `player_api.php`（检查 `user_info.auth`）与 Stalker `portal.php` 握手/资料接口逐条检测：
+
+- **已删除 3 条明确过期条目**：
+  - `Xtream_List.txt`：`zaintv.xyz`（`auth=0`）、`cistakosuza.petica.info`（HTTP 401）
+  - `Mac_List.txt`：`ip.king-cobra.eu`（HTTP 404）
+- **保留但当前网络无法验证的 3 条**：`line.4k-soy.cc`、`egaletv.cc`、`4kplay.nl`（代理拒绝或连接被远端关闭，未获得明确鉴权失败证据，故保守保留，已在文件注释中标注）
+- 删除了过期的转换失败日志 `Mac2Xtream.txt`
+
+后续可重新执行校验，若新网络环境下这些条目也返回 401 / `auth=0` / 404，再将其移除。
 
 ## 5. GitHub Actions 工作流
 
