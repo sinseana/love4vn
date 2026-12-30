@@ -2,6 +2,52 @@
 
 本仓库存放 IPTV 播放列表与维护工具。所有列表已按频道 URL 去重、补齐 `#EXTM3U` 头并修正 `#EXTINF` 与 URL 的配对；整理前的原始快照保存在 `backup/pre-cleanup` 分支，可随时回滚。
 
+## 图形界面（GUI，推荐）
+
+所有 Python 工具都已提供图形界面版本。GUI 主程序为 `love4vn_gui.py`，仅使用 Python 标准库 `tkinter`（Python 3.10+ 一般自带，无需额外安装即可打开界面）。原有 `.py` 命令行脚本全部保留，GitHub Actions 工作流不受影响。
+
+### 启动方式
+
+| 方式 | 操作 |
+|---|---|
+| Windows 双击 | 双击 `start_gui.bat`（自动以无控制台窗口启动） |
+| 命令行 | `python love4vn_gui.py` 或 `pythonw love4vn_gui.py` |
+| 直达单个工具 | `python <工具名>_gui.py`，例如 `python playlist_check_gui.py` |
+| 指定默认工具 | `python love4vn_gui.py playlist_check` |
+
+### 界面使用
+
+1. **工作目录**：默认是 GUI 所在目录（即仓库根目录）。若从别处启动，请点「浏览...」指向本仓库。
+2. **Python**：默认使用启动 GUI 的解释器；可切换为已安装依赖的其他 Python 路径。
+3. **左侧工具列表**：选择要运行的工具，右侧会自动生成对应的参数表单；勾选框对应命令行开关，下拉框对应枚举参数，带「选择...」的输入框可弹出文件对话框，带「保存为...」的可指定输出路径。
+4. **固定文件类工具**：表单中列出固定的输入/输出文件，点击「打开/编辑」可用系统默认程序打开（如编辑 `Xtream_List.txt`、`Mac_List.txt` 后再运行）。
+5. **▶ 运行工具**：在后台运行对应 `.py` 脚本，实时输出显示在底部「运行日志」；运行期间可点「■ 停止」终止任务。
+6. **检查依赖**：检测当前 Python 解释器缺少哪些第三方模块，并按提示执行 `pip install -r requirements.txt`。
+7. **打开工作目录**：快速打开仓库文件夹查看生成的结果文件。
+
+### GUI 工具与启动器对照
+
+| 工具 | 独立启动器 | 主要用途 |
+|---|---|---|
+| `playlist_check.py` | `playlist_check_gui.py` | 播放列表去重、格式修复、可选在线/分辨率检测（推荐） |
+| `IPTV_checker.py` | `IPTV_checker_gui.py` | 深度体检：分组/正则筛选、代理地域测试、截图、码率与分辨率过滤 |
+| `Xtreamlist2M3u.py` | `Xtreamlist2M3u_gui.py` | 读取 `Xtream_List.txt` 批量生成 M3U |
+| `Xtream2M3u.py` | `Xtream2M3u_gui.py` | 单个 Xtream 链接转 M3U，表单支持填写 `--url` |
+| `Mac2M3u.py` | `Mac2M3u_gui.py` | 读取 `Mac_List.txt` 批量转换 MAG 面板 |
+| `maclist.py` | `maclist_gui.py` | 单个 MAG 门户 + MAC 抓取，表单支持填写 `--url`、`--mac` |
+| `M3U_list.py` | `M3U_list_gui.py` | 多源 EPG / M3U 汇总生成 `output.m3u` |
+| `fstv.py` | `fstv_gui.py` | 无头浏览器抓取 FSTV24 生成 `FSTV24.m3u8` |
+| `Xtream.py` | `Xtream_gui.py` | M3U 链接侧边面板探测，表单支持填写 `--url` |
+| `transcribe.py` | `transcribe_gui.py` | 中英文字幕翻译 |
+
+> 说明：原交互输入脚本 `Xtream.py`、`maclist.py` 以及内置链接的 `Xtream2M3u.py` 已新增可选 `--url`（`maclist.py` 另有 `--mac`）参数供 GUI 传值；不传时保持原有行为不变，仍可在控制台交互或沿用脚本内置地址。
+
+### GUI 示例
+
+- **仅去重修复**：选择「播放列表检查与去重」，输入 `CXT.m3u`、输出 `checked.m3u`，保持「跳过链接可用性检测」「跳过分辨率检测」勾选，点击「▶ 运行工具」。
+- **在线体检并按分辨率过滤**：同一工具中取消勾选「跳过链接可用性检测」，「最低分辨率」选 `720p`，运行。
+- **修改凭据后再转换**：选择「Xtream 账号批量转 M3U」，在表单中点击 `Xtream_List.txt` 的「打开/编辑」，保存后点击「▶ 运行工具」。
+
 ## 1. 环境准备
 
 ```bash

@@ -24,6 +24,12 @@
   `main-selected.m3u`, `main_light-ott-selected.m3u`, `FSTV24.m3u8`, `playlist.m3u8`
 - `playlist_check.py` 的检查结果默认输出为 `checked.m3u`，已加入 `.gitignore`，避免重复文件再次入库
 
+### 图形界面（GUI，推荐不想用命令行时使用）
+- **双击 `start_gui.bat`**，或运行 `python love4vn_gui.py`（无控制台窗口可用 `pythonw love4vn_gui.py`）
+- 仅依赖 Python 标准库 `tkinter`，界面可配置全部 10 个工具的参数、实时查看日志、随时停止，并内置「检查依赖」按钮
+- 每个工具另有独立启动器 `*_gui.py`，例如 `python playlist_check_gui.py` 直达对应工具
+- 详细说明见 [USAGE.md](USAGE.md) 的「图形界面」章节
+
 ### 工具脚本
 - `playlist_check.py` — 统一的播放列表检查/去重工具（替代 7 个重复的 `*_check*.py`）
   - 仅整理去重：`python playlist_check.py -i CXT.m3u -o checked.m3u --skip-url-check --skip-resolution-check`

@@ -328,7 +328,16 @@ def animar_progresso():
 
 print(banner)
 print("\033[1m[\033[93m⚠️ \033[0m\033[1m]\033[41m O LINK M3U FORNECIDO NÃO DEVE ESTAR VENCIDO\033[0m\n")
-link_m3u = input("\033[1m[\033[93m?\033[1m]\033[0m\033[33m DIGITE UM LINK M3U:\033[0m ")
+# GUI 模式：支持 --url 直接传入 M3U 链接；未传时保持原交互输入
+import sys as _gui_sys
+_gui_url = ""
+for _i, _arg in enumerate(_gui_sys.argv[1:], 1):
+    if _arg.startswith("--url="):
+        _gui_url = _arg.split("=", 1)[1].strip()
+    elif _arg == "--url" and _i + 1 < len(_gui_sys.argv):
+        _gui_url = _gui_sys.argv[_i + 1].strip()
+
+link_m3u = _gui_url or input("\033[1m[\033[93m?\033[1m]\033[0m\033[33m DIGITE UM LINK M3U:\033[0m ")
 status = verificar_status_m3u(link_m3u)
 printp = ("""\033[1m[\033[91m!\033[1m]\033[0m\033[31m LINK M3U:\033[1;30;40;1m""" + link_m3u + """\n\033[0m"""
 )

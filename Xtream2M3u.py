@@ -6,6 +6,16 @@ import json
 import platform
 import datetime
 
+
+def _cli_arg(flag: str) -> str:
+    """读取可选命令行参数 --flag value 或 --flag=value（供 GUI 调用）。"""
+    for i, arg in enumerate(sys.argv[1:], 1):
+        if arg.startswith(flag + "="):
+            return arg.split("=", 1)[1].strip()
+        if arg == flag and i + 1 < len(sys.argv):
+            return sys.argv[i + 1].strip()
+    return ""
+
 if platform.system() == "Windows":
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
@@ -238,7 +248,7 @@ class GetChannels:
             print(f"🏆 File M3U thể thao đã lưu: {sport_file}")
 
 def main():
-    url_input = "http://groundhogday.in:80/get.php?username=Jok123&password=Jok123&type=m3u_plus&output=m3u8" #input("Enter URL to fetch channels: ").strip()
+    url_input = _cli_arg("--url") or "http://groundhogday.in:80/get.php?username=Jok123&password=Jok123&type=m3u_plus&output=m3u8" #input("Enter URL to fetch channels: ").strip()
     if not url_input:
         print("Error: No URL provided.")
         sys.exit(1)

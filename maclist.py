@@ -6,6 +6,16 @@ import sys
 import re
 from typing import Dict, Tuple, Optional, Any, List
 
+
+def _cli_arg(flag: str, default: str = "") -> str:
+    """读取可选命令行参数 --flag value 或 --flag=value（供 GUI 调用）。"""
+    for i, arg in enumerate(sys.argv[1:], 1):
+        if arg.startswith(flag + "="):
+            return arg.split("=", 1)[1].strip()
+        if arg == flag and i + 1 < len(sys.argv):
+            return sys.argv[i + 1].strip()
+    return default
+
 #IPTV_link = "http://mag.ukhd.tv/c/"
 #Input_Mac = "00:1A:79:5F:CD:59"
 
@@ -162,8 +172,8 @@ def save_channel_list(
 def main() -> None:
     """Main function to orchestrate the process."""
     try:
-        base_url = "http://saray68.darktv.nl/c/" #get_base_url()
-        mac = "00:1A:79:04:0F:AD" #get_mac_address()
+        base_url = _cli_arg("--url", "http://saray68.darktv.nl/c/") #get_base_url()
+        mac = _cli_arg("--mac", "00:1A:79:04:0F:AD") #get_mac_address()
 
         session = requests.Session()
         session.cookies.update({"mac": mac})
