@@ -1,20 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="vtv1hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/nfkmvAY.png",VTV1 (HD 8Mbps)
-udp://@225.1.2.249:30120
 #EXTINF:-1 tvg-id="" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/nfkmvAY.png",VTV1 (HD 4Mbps)
 udp://@225.1.4.1:30120
+#EXTINF:-1 tvg-id="vtv1hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/nfkmvAY.png",VTV1 (HD 8Mbps)
+udp://@225.1.2.249:30120
 #EXTINF:-1 tvg-id="vtv1hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/nfkmvAY.png",VTV1 (HD 8.5Mbps)
 udp://@225.1.3.1:30120
-#EXTINF:-1 tvg-id="vtv2hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/BVwi3K3.png",VTV2 (HD 8.5Mbps)
-udp://@225.1.3.5:30120
-#EXTINF:-1 tvg-id="vtv2hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/BVwi3K3.png",VTV2 (HD 8Mbps)
-udp://@225.1.2.13:30120
-#EXTINF:-1 tvg-id="" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/BVwi3K3.png",VTV2 (HD 4Mbps)
-udp://@225.1.4.2:30120
-#EXTINF:-1 tvg-id="vtv3hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/7rLCvgS.png",VTV3 (HD 8Mbps)
-udp://@225.1.2.247:30120
 #EXTINF:-1 tvg-id="vtv3hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/7rLCvgS.png",VTV3 (HD 8.5Mbps)
 udp://@225.1.3.2:30120
+#EXTINF:-1 tvg-id="" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/BVwi3K3.png",VTV2 (HD 4Mbps)
+udp://@225.1.4.2:30120
+#EXTINF:-1 tvg-id="vtv2hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/BVwi3K3.png",VTV2 (HD 8.5Mbps)
+udp://@225.1.3.5:30120
+#EXTINF:-1 tvg-id="vtv3hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/7rLCvgS.png",VTV3 (HD 8Mbps)
+udp://@225.1.2.247:30120
+#EXTINF:-1 tvg-id="vtv2hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/BVwi3K3.png",VTV2 (HD 8Mbps)
+udp://@225.1.2.13:30120
 #EXTINF:-1 tvg-id="" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/7rLCvgS.png",VTV3 (HD 4Mbps)
 udp://@225.1.4.3:30120
 #EXTINF:-1 tvg-id="vtv4hd" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/9zVTtsA.png",VTV4 (HD 8Mbps)
@@ -75,8 +75,6 @@ udp://@225.1.3.95:30120
 udp://@225.1.4.9:30120
 #EXTINF:-1 tvg-id="axnhd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/Rwm7Lod.png",AXN (HD 8Mbps)
 udp://@225.1.2.225:30120
-#EXTINF:-1 tvg-id="VietnamToday.vn@HD" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/xW9rY7s.png",Vietnam Today (1080p) (eng9) (English) (Undefined) - 1080P
-https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/7nIUtCU.png",HBO (HD 4Mbps)
 udp://@225.1.4.183:30120
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/7nIUtCU.png",HBO (HD 4Mbps)
@@ -97,10 +95,12 @@ udp://@225.1.3.81:30120
 udp://@225.1.1.136:30120
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/N69Cori.png",Dreamworks (HD 4Mbps)
 udp://@225.1.4.39:30120
-#EXTINF:-1 tvg-id="WipeoutXtra.us@SD" group-title="Giải Trí" tvg-logo="https://i.imgur.com/UDeCRW1.png",Wipeout Xtra (1080p) (eng10) (English) (Entertainment) - 1080P
-https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="VietnamToday.vn@HD" group-title="Kênh VTV" tvg-logo="https://i.imgur.com/xW9rY7s.png",Vietnam Today (1080p) (eng9) (English) (Undefined) - 1080P
+https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Wipeout Xtra (CA)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-wipeoutxtra-lgca/playlist.m3u8
+#EXTINF:-1 tvg-id="WipeoutXtra.us@SD" group-title="Giải Trí" tvg-logo="https://i.imgur.com/UDeCRW1.png",Wipeout Xtra (1080p) (eng10) (English) (Entertainment) - 1080P
+https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Wipeout Xtra (GB)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-wipeoutxtra-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@Italy" group-title="Giải Trí" tvg-logo="https://i.imgur.com/VIpQJxL.png",Failarmy (ita1) (Italian) (Comedy)
@@ -111,10 +111,10 @@ https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
 https://the-pet-collective-international-in.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Italy" group-title="Giải Trí" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective (ita2) (Italian) (Family)
 https://the-pet-collective-international-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ThePetCollective.us@US" group-title="Giải Trí" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective (1080p) [Geo-blocked] (eng9) (English) (Family) - 1080P
-https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Spain" group-title="Giải Trí" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective (spa6) (Spanish) (Family)
 https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us@US" group-title="Giải Trí" tvg-logo="https://i.imgur.com/yH7n2dF.png",The Pet Collective (1080p) [Geo-blocked] (eng9) (English) (Family) - 1080P
+https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="LovePets.ca@US" group-title="Giải Trí" tvg-logo="https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png",Love Pets (1080p) (eng5) (English) (Documentary) - 1080P
 https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Love Pets (SE)
@@ -127,104 +127,100 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-lovepetsemea-
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01576-blueskyeenterta-lovepetsemea-lgfi/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://images.vizio.com/v4/btv/1/1736243137/1/267/150/0.jpg",Love Pets
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-lovepetsusa-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk2ODE1MDcyMH0
-#EXTINF:-1 tvg-id="GBBD1100003I0" group-title="Giải Trí" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100003I0_20250107T030715SQUARE.png",Love Pets
-https://jmp2.uk/stvp-GBBD1100003I0
 #EXTINF:-1 tvg-id="Mythbusters.us@UK" group-title="Giải Trí" tvg-logo="https://i.imgur.com/wzzjvcH.png",Mythbusters (1080p) (eng6) (English) (Series) - 1080P
 https://d2bog959vw5xq.cloudfront.net/playlist/amg00627-banijayfast-mythbusters-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="510889" group-title="Giải Trí" tvg-logo="https://images.vizio.com/v4/btv/1/1736094356/1/267/150/0.jpg",MythBusters
 https://amg00136-wbd-amg00136c44-vizio-us-9172.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-mythbustersall-vizious/playlist.m3u8?app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&dnt=%7bDNT%7d&did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&coppa=%7bCOPPA%7d&skip=%7bSKIPPABLE%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYwODIzMTkxOH0
+#EXTINF:-1 tvg-id="GBBD1100003I0" group-title="Giải Trí" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1100003I0_20250107T030715SQUARE.png",Love Pets
+https://jmp2.uk/stvp-GBBD1100003I0
 #EXTINF:-1 tvg-id="510889" group-title="Giải Trí" tvg-logo="https://i.imgur.com/wzzjvcH.png",Mythbusters
 https://amg00627-amg00627c14-samsung-ph-4556.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mythbusters-samsungph/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Giải Trí",INWILD (Geo)
+https://amg00861-amg00861c7-firetv-us-4725.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="INWILD.nl@SD" group-title="Giải Trí" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",INWILD (1080p) (eng5) (English) (Documentary) - 1080P
+https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="492900" group-title="Giải Trí" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2100006GK_20250811T172951SQUARE.png",River Monsters
 https://jmp2.uk/stvp-GB2100006GK
 #EXTINF:-1 tvg-id="InWild.it@SD" group-title="Giải Trí" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Inwild.png",InWild
 https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="INWILD.nl@SD" group-title="Giải Trí" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",INWILD (1080p) (eng5) (English) (Documentary) - 1080P
-https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Giải Trí",INWILD (Geo)
-https://amg00861-amg00861c7-firetv-us-4725.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GBBA220000751" group-title="Giải Trí" tvg-logo="https://warningfm.github.io/v3/img/VZS5v61.png?v=1.0.0.1",INWILD
-https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="INBA4900007JX" group-title="Giải Trí" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20230308T013510SQUARE.png_20230308013511.png",INWILD
-https://jmp2.uk/stvp-INBA4900007JX
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d",Adventure Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GBBA220000751" group-title="Giải Trí" tvg-logo="https://warningfm.github.io/v3/img/VZS5v61.png?v=1.0.0.1",INWILD
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/OLQMFpI.png",Inwild
 https://amg00861-amg00861c7-samsung-ph-4632.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (NL)
 https://autentic-adventure-earth-1-nl.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (AU)
 https://autentic-adventure-earth-1-au.lg.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="INBA4900007JX" group-title="Giải Trí" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900007JX_20230308T013510SQUARE.png_20230308013511.png",INWILD
+https://jmp2.uk/stvp-INBA4900007JX
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (GB)
 https://autentic-adventure-earth-1-gb.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (FI)
 https://autentic-adventure-earth-1-fi.lg.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (IE)
-https://autentic-adventure-earth-1-ie.lg.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (DK)
-https://autentic-adventure-earth-1-dk.lg.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (NO)
-https://autentic-adventure-earth-1-no.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="discoveryhd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/2JR5vSZ.png",Discovery Channel (HD 8Mbps)
 udp://@225.1.1.238:30120
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/2JR5vSZ.png",Discovery Channel (HD 4Mbps)
 udp://@225.1.4.24:30120
-#EXTINF:-1 tvg-id="GBBA220000751" group-title="Giải Trí" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA220000751_20250107T022608SQUARE.png",INWILD
-https://jmp2.uk/stvp-GBBA220000751
-#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (SE)
-https://autentic-adventure-earth-1-se.lg.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (IE)
+https://autentic-adventure-earth-1-ie.lg.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (DK)
+https://autentic-adventure-earth-1-dk.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/STCTI1F.png",Discovery Asia (HD 4Mbps)
 udp://@225.1.4.25:30120
 #EXTINF:-1 tvg-id="discoveryasiahd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/STCTI1F.png",Discovery Asia (HD 8Mbps)
 udp://@225.1.2.223:30120
-#EXTINF:-1 tvg-id="516394" group-title="Giải Trí" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49438_dark_360w_270h.png",National Geographic
-http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (NO)
+https://autentic-adventure-earth-1-no.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/TBgGuJy.png",Animal Planet (HD 4Mbps)
 udp://@225.1.4.209:30120
 #EXTINF:-1 tvg-id="animalhd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/TBgGuJy.png",Animal Planet (HD 8Mbps)
 udp://@225.1.1.231:30120
-#EXTINF:-1 tvg-id="Animal.Planet.uk" group-title="Giải Trí" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png",Animal Planet
-http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Giải Trí" tvg-logo="https://s3.aynaott.com/storage/18d95033c5d53fc3b159141a842fdeac",Animal Planet HD
-https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Giải Trí",Adventure Earth (SE)
+https://autentic-adventure-earth-1-se.lg.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GBBA220000751" group-title="Giải Trí" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBA220000751_20250107T022608SQUARE.png",INWILD
+https://jmp2.uk/stvp-GBBA220000751
 #EXTINF:-1 tvg-id="fashionhd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/ALDt1JX.png",Fashion TV (HD 8Mbps)
 udp://@225.1.2.227:30120
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/ALDt1JX.png",FASHION TV (HD 4Mbps)
 udp://@225.1.4.20:30120
-#EXTINF:-1 tvg-id="524105" group-title="Giải Trí",Fashion TV
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01546-ftv-fashiontv-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="516394" group-title="Giải Trí" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49438_dark_360w_270h.png",National Geographic
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 #EXTINF:-1 tvg-id="outdoorhd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/x4zXtYX.png",Outdoor Channel (HD 8Mbps)
 udp://@225.1.3.85:30120
 #EXTINF:-1 tvg-id="outdoorhd" group-title="Giải Trí" tvg-logo="https://i.imgur.com/x4zXtYX.png",Outdoor Channel (HD 8Mbps)
 udp://@225.1.2.215:30120
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.imgur.com/x4zXtYX.png",Outdoor Channel (HD 4Mbps)
 udp://@225.1.4.210:30120
+#EXTINF:-1 tvg-id="Animal.Planet.uk" group-title="Giải Trí" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png",Animal Planet
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-id="524105" group-title="Giải Trí",Fashion TV
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01546-ftv-fashiontv-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="AlwaysFunnyVideos.us@SD" group-title="Giải Trí" tvg-logo="https://i.imgur.com/vfdN5Xl.png",Always Funny Videos (720p) (eng1) (English) (Series) - 720P
 https://d24l3uppudokci.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Gardening with Monty Don
 https://all3media-gardening-with-monty-don-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN 2" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hJr0Ay6.png",- ESPN2 ALT
-http://46.151.196.223:14438
 #EXTINF:-1 tvg-id="ESPN 4" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hJr0Ay6.png",- ESPN4 ALT
 http://46.151.196.223:14450
-#EXTINF:-1 tvg-id="ESPN 5" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hJr0Ay6.png",- ESPN5 ALT
-http://46.151.196.223:14456
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://img.platform.wurl.dev/channel/2198/lg/ae6736/LG-Logo-PNG-100x100_v1.png",102 Scripps Sports Network
 https://wurlewscripps.global.transmit.live/hls/699df66287f734395f248b2b/v1/e_w_scripps_scrippssports_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=2198&wurl_name=ScrippsSportsNetwork&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
-#EXTINF:-1 tvg-id="30AGolfKingdom.us" group-title="Thể Thao" tvg-logo="https://golfkingdom.net/wp-content/uploads/2022/04/golf-kingdom-st.jpg",30A Golf Kingdom
-https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://aic-ngfts.lge.com/fts/gftsDownload.lge?biz_code=CDP&func_code=METADATA_FILE&file_path=/cdp/resize_image/20250617/channel_600x200_363fd309-7f49-4b00-9e93-3ca3bfe22ed9.png",447 SportsGrid
 https://sportsgrid-lg-us.amagi.tv/hls/amagi_hls_data_sportsgri-sportsgrid-lgus/CDN/master.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&givn=[NONCE]
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/foxsports/foxsports_logo_lg.png",450 Fox Sports
-https://amg02855-foxsports-amg02855c1-lg-us-1388.playouts.now.amagi.tv/playlist/amg02855-foxnewsnetwork-foxsports-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
+#EXTINF:-1 tvg-id="30AGolfKingdom.us" group-title="Thể Thao" tvg-logo="https://golfkingdom.net/wp-content/uploads/2022/04/golf-kingdom-st.jpg",30A Golf Kingdom
+https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/ryz/Lglogos/Ryz_AllWhiteLogo_400x200_for%20LG.png",452 RYZ Sports
 https://amg27125-amg27125c1-amgplt0023.playout.now3.amagi.tv/playlist/amg27125-amg27125c1-amgplt0023/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
+#EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Giải Trí" tvg-logo="https://s3.aynaott.com/storage/18d95033c5d53fc3b159141a842fdeac",Animal Planet HD
+https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/foxsports/foxsports_logo_lg.png",450 Fox Sports
+https://amg02855-foxsports-amg02855c1-lg-us-1388.playouts.now.amagi.tv/playlist/amg02855-foxnewsnetwork-foxsports-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://img.platform.wurl.dev/channel/1358/lg/2b0c5b/LG-Logo-PNG-100x100_v2.png",460 Fubo Sports
 https://wurlfubo.global.transmit.live/hls/67f42332d3dd98936978f581/v1/fubotv_fubo_sports_network_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1358&wurl_name=FuboSportsNetwork&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/gZmGBZE.jpg",4621 Tennis+
-https://amg01935-amg01935c1-amgplt0352.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/YSN_logo_400x200.png",463 Yahoo! Sports Network
 https://amg12058-c15studio-amg12058c12-lg-us-9276.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-yahoosportsnetwork-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/gZmGBZE.jpg",4621 Tennis+
+https://amg01935-amg01935c1-amgplt0352.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/ABC_LG/ESPN/Espn_400X200.png",466 ESPN 8: The Ocho
 https://amg00497-amg00497c24-amgplt0023.playout.now3.amagi.tv/playlist/amg00497-amg00497c24-amgplt0023/playlist.m3u8?ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.deviceid=[DEVICE_ID]&ads.donotsell=[DNS]&ads.gdpr=[GDPR]&ads.lat=[LMT]&ads.ua=[UA]&ads.country=[COUNTRY]&ads.devicetype=[DEVICE_TYPE]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.targetad=[TARGETAD_ALLOWED]&ads.usprivacy=[US_PRIVACY]&ads.appname=[APP_NAME]&ads.bundleid=[APP_BUNDLE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://dki01q1l7yn3y.cloudfront.net/thumbnails-platform-prod/assets/cs::content::channels/0-2048/1386-LG-Logo-PNG-100x100_v1.png",468 MSG SportsZone
@@ -233,114 +229,100 @@ https://wurlrainbowmedia.global.transmit.live/hls/68c4987e18e2a74e37774fb6/v1/am
 https://womensnetwork-lg.amagi.tv/hls/amagi_hls_data_lgAAAAAAA-womensnetwork/CDN/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&givn=[NONCE]
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://d2epwduv7bstma.cloudfront.net/Dazn_Ringside/LG/DAZN_RINGSIDE_WHITE_800x264_TV.png",471 DAZN Ringside
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznringside-lgus/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/xSjB51j/aspor.png",A SPOR
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/V6Kaqha.png",ACCDN (1080p) (eng1) (English) (Sports) - 1080P
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ACISportTV.it@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/U8cHMOt.png",ACI Sport TV (1080p) (ita1) (Italian) (Sports) - 1080P
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-id="ESPN 5" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hJr0Ay6.png",- ESPN5 ALT
+http://46.151.196.223:14456
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/xSjB51j/aspor.png",A SPOR
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/YWIJdai.png",Africa 24 English (1080p),Africa 24 Sport (1080p) - 1080P
 https://edge17.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Africa 24 Sport (1080p) - 1080P
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Africa 24 Sport 🇳🇬
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1 tvg-id="392303" group-title="Thể Thao",Arena Sport 1 HR 🇭🇷
-http://lb.wisp.cat/lb0/ArenaSport1_HR/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="392298" group-title="Thể Thao",Arena Sport 5 HR 🇭🇷
-https://hls8.ua3.wisp.cat/ArenaSport5_HR/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-id="ATGLive.se@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/bPWFXkL.png",ATG Live (720p) (swe1) (Swedish) (Sports) - 720P
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",AYM SPORT 🇺🇸
+https://aym-as.otteravision.com/aym/as/as_720p_high.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",ASPORYEDEK
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://files.manuscdn.com/user_upload_by_module/session_file/310519663101870451/TNVOOYCEFpPXPDwC.png",ASPORYEDEK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/a-spor-tr.png",ASPORYEDEK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_1080p.m3u8
-#EXTINF:-1 tvg-id="ATGLive.se@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/bPWFXkL.png",ATG Live (720p) (swe1) (Swedish) (Sports) - 720P
-https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",AYM SPORT 🇺🇸
-https://aym-as.otteravision.com/aym/as/as_720p_high.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.postimg.cc/Vk0j0TtQ/image.jpg",Bahrain Sports 1
-https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/chunklist.m3u8
-#EXTINF:-1 tvg-id="BahrainSports1.bh" group-title="Thể Thao" tvg-logo="https://i.imgur.com/fBpLsbC.png",Bahrain Sports 1 (720p) [Not 24/7] - 720P
-https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-#EXTINF:-1 tvg-id="BahrainSports2.bh" group-title="Thể Thao" tvg-logo="https://i.imgur.com/ZkuZmIo.png",Bahrain Sports 2 (720p) [Not 24/7] - 720P
-https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",BeIN Sport 1 HD 🇶🇦
-http://s.only4.tv/5588/index.m3u8?token=jZqqvnnqCs
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",BeIN Sport 6 HD 🇶🇦
-http://s.only4.tv/5593/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",BEIN SPORT EXTRA Ñ 🇪🇸
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://www.beinsportsxtra.com/_next/image?url=https%3A%2F%2Fresources.beinsportsxtra.com%2Fxtra%2Flogo_bein_sport_xtra_plain_55537aef6c.png&w=375&q=100",Bein Sport Xtra
 https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Bein Sports 7 HD 🇶🇦
-http://s.only4.tv/9015/index.m3u8?token=jZqqvnnqCs
+#EXTINF:-1 tvg-id="BahrainSports2.bh" group-title="Thể Thao" tvg-logo="https://i.imgur.com/ZkuZmIo.png",Bahrain Sports 2 (720p) [Not 24/7] - 720P
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 tvg-id="XUMO_99991387" group-title="Thể Thao" tvg-logo="https://image.xumo.com/v1/channels/channel/99991387/300x300.webp?type=color_onBlack",beIN SPORTS XTRA
 https://bein-xtra-xumo.amagi.tv/hls/amagi_hls_data_beinAAAAA-bein-xtra-xumoA/CDN/master.m3u8?is_lat=[IS_LAT]&us_privacy=[CCPA_Value]
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",BeIN Sport 1 HD 🇶🇦
+http://s.only4.tv/5588/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png",BeIN Sports XTRA (1080p) - 1080P
 https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/V562tpO.png",beIN Sports XTRA en Espanol (1080p) (spa1) (Spanish) (Sports) - 1080P
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Bein Sports Xtra 🛡️
 https://bein-esp-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",BeIN Sport 6 HD 🇶🇦
+http://s.only4.tv/5593/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://www.beinsportsxtra.com/_next/image?url=https%3A%2F%2Fresources.beinsportsxtra.com%2Fxtra%2Flogo_bein_sport_xtra_plain_55537aef6c.png&w=375&q=100",Bein SportXtra
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Bein Sports 7 HD 🇶🇦
+http://s.only4.tv/9015/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://www.beinsportsxtra.com/_next/image?url=https%3A%2F%2Fresources.beinsportsxtra.com%2Fxtra%2Flogo_bein_sport_xtra_espanol_plain_dfc8c8970b.png&w=375&q=100",Bein SportXtra Ñ
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BilliardTV.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/BZijfKh.png",Billiard TV (1080p) (eng2) (English) (Sports) - 1080P
 https://1621590671.rsc.cdn77.org/HLS/BILLIARDTV.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Burnley vs Bournemouth AFC
 https://freeiptv2026.sepak7042.workers.dev/go
-#EXTINF:-1 tvg-id="480591" group-title="Thể Thao",Canal+ Sport 5 CZ
-http://lb.wisp.cat/lb0/Canal_plus_Sport_5_HD/video.m3u8?token=AUSnMTD
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://images.iptvmate.net/tvglogo/e66c23a9699af17a826414b61baa5c93.png",CBS Sports HQ
 http://dai.google.com/linear/hls/event/9Lq0ERvoSR-z9AwvFS-xYA/master.m3u8
 #EXTINF:-1 tvg-id="XUMO_99991645" group-title="Thể Thao" tvg-logo="https://image.xumo.com/v1/channels/channel/99991645/300x300.webp?type=color_onBlack",CBS Sports HQ
 https://dai.google.com/linear/hls/event/9Lq0ERvoSR-z9AwvFS-xYA/master.m3u8?imafw_csid=[CBSSPORTS_CSID];imafw__fw_h_referer=com.xumo.app&imafw__fw_did=dpid:[deviceID]&imafw__fw_is_lat=[LIMITED_AD_TRACKING]&imafw__fw_vcid2=[PPID]&imafw__fw_app_bundle=[app_bundle]&imafw_is_lat=[LIMITED_AD_TRACKING]
-#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/q8BENJg.png",CBS Sports HQ (1080p) [Geo-blocked] (eng2) (English) (Sports) - 1080P
-https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://www.tvchinese.net/uploads/tv/fyzq.jpg",CCTV FOOTBALL
-http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",CCTB Golf & Tennis
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://www.tvchinese.net/uploads/tv/fyzq.jpg",CCTV FOOTBALL
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CBSSportsHQ.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/q8BENJg.png",CBS Sports HQ (1080p) [Geo-blocked] (eng2) (English) (Sports) - 1080P
+https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
 #EXTINF:-1 tvg-id="67b7c9a0d9391b69ebb03e1a" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/352f5cc7-f782-4ce5-8f68-aa78e51650ce",Cowboy+ Sports
 https://amg17292-amg17292c1-freelivesports-emea-6961.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",DAZN (CA) Geo
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-dazntv-lgca/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",DAZN Ringside (US) Geo
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznringside-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",DD SPORT
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_6.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",DAZN Ringside (US) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznringside-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",DAZN (CA) Geo
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-dazntv-lgca/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",DD Sports SD (1080p) - 1080P
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 tvg-id="DraftKingsNetwork.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/SFYhgrt.png",DraftKings Network (1080p) (eng3) (English) (Sports) - 1080P
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",EKOL SPORTS 🇹🇷
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/c4ca1fe1-e4ef-496a-9e97-b41a55910e43.png",EKOLSPORTSYEDEK
-https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8?autoplay=1
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://m.prectv60.lol/uploads/cache/channel_thumb/uploads/jpg/80d8999029533191ed8383fb12ccf042.jpg",EKOLSPORTSYEDEK
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Eleven Sports 2 HD
-http://lb.wisp.cat/lb0/PL_Eleven_Sports_2_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="447031" group-title="Thể Thao",ESPN 2 🇦🇷
-http://191.97.49.82:8001/play/a00m/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/c4ca1fe1-e4ef-496a-9e97-b41a55910e43.png",EKOLSPORTSYEDEK
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8?autoplay=1
 #EXTINF:-1 tvg-id="ESPN+.Dummy.us" group-title="Thể Thao",ESPN 🇦🇷
 http://181.118.156.46:8000/play/a04g/index.m3u8
-#EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD" group-title="Thể Thao" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",ESPN8 The Ocho (1080p) (eng3) (English) (Sports) - 1080P
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie@US" group-title="Thể Thao" tvg-logo="https://i.imgur.com/cjXzWsI.png",F1 Channel (1080p) [Geo-blocked] (eng4) (English) (Sports) - 1080P
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FanDuelRacing.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/84lMjSj.png",FanDuel Racing (eng4) (English) (Sports)
-https://d3ehq1uaxory6w.cloudfront.net/out/v1/35c05f080f4e49a4b4eb031b5a14e505/TVG2index_2.m3u8
 #EXTINF:-1 tvg-id="FanDuelTV.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/YPHrFU0.png",FanDuel TV (720p) (eng4) (English) (Sports) - 720P
 https://d2jl8r92tdc3f1.cloudfront.net/out/v1/59419700344b4625b7cb0693ba265ea3/TVGindex_1.m3u8
-#EXTINF:-1 tvg-id="FBTV.tr@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/qBVqtYd.png",FB TV (eng4) (English) (Sports)
-http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",FOX Sports (1080p) - 1080P
-https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:-1 tvg-id="FanDuelRacing.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/84lMjSj.png",FanDuel Racing (eng4) (English) (Sports)
+https://d3ehq1uaxory6w.cloudfront.net/out/v1/35c05f080f4e49a4b4eb031b5a14e505/TVG2index_2.m3u8
+#EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD" group-title="Thể Thao" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",ESPN8 The Ocho (1080p) (eng3) (English) (Sports) - 1080P
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",FOX Sports (1080p) [Geo-blocked] - 1080P
 https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",FOX Sports (1080p) - 1080P
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="FTFSports.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/yvUjOI3.png",FTF Sports (720p) (eng4) (English) (Sports) - 720P
 https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8
 #EXTINF:-1 tvg-id="Fubo.Sports.us" group-title="Thể Thao" tvg-logo="https://images.vizio.com/v4/btv/1/1647012810/1/267/150/0.jpg",fubo Sports
@@ -349,37 +331,33 @@ https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fub
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="FUELTV.pt@EMEA" group-title="Thể Thao" tvg-logo="https://i.imgur.com/I8mviBy.png",FUEL TV (1080p) (eng4) (English) (Sports) - 1080P
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:-1 tvg-id="FUELTV.pt@AU" group-title="Thể Thao" tvg-logo="https://i.imgur.com/I8mviBy.png",Fuel TV (1080p) (eng4) (English) (Sports) - 1080P
-https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="GamePlus.ca@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/Lj69WbR.png",Game+ (720p) (eng4) (English) (Sports) - 720P
-https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="geFast.br@SD" group-title="Thể Thao" tvg-logo="https://i.ibb.co/WGXHDnF/logo-ge-fast.png",ge Fast (1080p) (por1) (Portuguese) (Sports) - 1080P
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GamePlus.ca@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/Lj69WbR.png",Game+ (720p) (eng4) (English) (Sports) - 720P
+https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="FUELTV.pt@AU" group-title="Thể Thao" tvg-logo="https://i.imgur.com/I8mviBy.png",Fuel TV (1080p) (eng4) (English) (Sports) - 1080P
+https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="68af5411356f6fb90655e8d0" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/aef93e60-809c-4253-8a6f-012ad4a18842",Golf Network
 https://amg26268-amg26268c12-freelivesports-emea-9477.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg26268-sportsstudio-golfnetworkchannel-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",GolfPass (1080p) - 1080P
+https://d2icntm6fhxrry.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="HorseTV.it@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/nK4UUX4.png",Horse TV (720p) (ita1) (Italian) (Sports) - 720P
+https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="FBTV.tr@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/qBVqtYd.png",FB TV (eng4) (English) (Sports)
+http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Golf.Channel.ca2" group-title="Thể Thao" tvg-logo="https://mimipipi22.github.io/logo/antik/golfchannel.jpg",GOLF CHANNEL 🇸🇰
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://webtv.sk/
 #EXTVLCOPT:http-origin=https://webtv.sk
 https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",GolfPass (1080p) - 1080P
-https://d2icntm6fhxrry.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="HorseTV.it@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/nK4UUX4.png",Horse TV (720p) (ita1) (Italian) (Sports) - 720P
-https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",HT SPOR 🇹🇷
 https://ciner-live.ercdn.net/htspor/htspor_1080p.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",HTSPORYEDEK
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&ppid=675956db19f9bb686edda21d15d911e8&dfp_paln=AQzzBGQEBm1BO0E2iVe9tLfcsqJ3gAOMJ63P8Ch
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",HTSpor TV 🇹🇷
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",HTSPORYEDEK
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&ppid=675956db19f9bb686edda21d15d911e8&dfp_paln=AQzzBGQEBm1BO0E2iVe9tLfcsqJ3gAOMJ63P8Ch
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",HTSPORYEDEK
 https://ciner-live.ercdn.net/htspor/htspor.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png",HTSPORYEDEK
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png",HTSPORYEDEK
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&ce=3
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",HTSPORYEDEK
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor_1080p.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/z7NOxJ3.png",HTV THỂ THAO (HD 4Mbps)
 udp://@225.1.4.60:30120
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="Thể Thao" tvg-logo="https://i.imgur.com/z7NOxJ3.png",HTV Thể Thao (HD 8Mbps)
@@ -392,72 +370,56 @@ udp://@225.1.2.175:30120
 http://212.102.60.80/Infosport/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",K-Star Golf
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5498
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png",HTSPORYEDEK
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&ce=3
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",KTV SPORT
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b2500000_t64NzIwcA==.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",KTV SPORT PLUS
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8
-#EXTINF:-1 tvg-id="LacrosseTV.us@SD" group-title="Thể Thao" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj",Lacrosse TV (720p) (eng5) (English) (Sports) - 720P
-https://1840769862.rsc.cdn77.org/FTF/LSN_SCTE.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png",HTSPORYEDEK
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",HTSPORYEDEK
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor_1080p.m3u8
 #EXTINF:-1 tvg-id="INBD4700014DU" group-title="Thể Thao" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD4700014DU_20240417T022455SQUARE.png",MAVTV Motorsports
 https://jmp2.uk/stvp-INBD4700014DU
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",MAX SPORT 2 HD
-http://lb.wisp.cat/lb0/MAX_SPORT_2_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",MAX SPORT 4 HD
-http://lb.wisp.cat/lb0/MAX_SPORT_4_HD/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-id="LacrosseTV.us@SD" group-title="Thể Thao" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj",Lacrosse TV (720p) (eng5) (English) (Sports) - 720P
+https://1840769862.rsc.cdn77.org/FTF/LSN_SCTE.m3u8
 #EXTINF:-1 tvg-id="MLB.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/ym3su2J.png",MLB Channel (1080p) [Geo-blocked] (eng6) (English) (Sports) - 1080P
 https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-id="MMATVcom.ru@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/QhdxNsB.png",MMA TV.com (1080p) (eng6) (English) (Sports) - 1080P
-https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 tvg-id="MidpenMediaCenterChannel28.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/RPJiolQ.png",Midpen Media Center Youth Education and Sports Channel 28 (720p) (eng6) (English) (Education) - 720P
-https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/z854PC3.png",MNB Sport (1080p) - 1080P
-https://live.mnb.mn/hls/mnb_sport.stream.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",MSG SportsZone (720p) - 720P
 https://d2a31kzot4f8t3.cloudfront.net/v1/amc_msgsportszone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="MoreThanSportsTV.de" group-title="Thể Thao" tvg-logo="https://i.imgur.com/SLrjImc.png",More Than Sports TV (1080p) - 1080P
-https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+#EXTINF:-1 tvg-id="MMATVcom.ru@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/QhdxNsB.png",MMA TV.com (1080p) (eng6) (English) (Sports) - 1080P
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="NBATV.us@SD" group-title="Thể Thao" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",NBA TV (1080p) [Geo-blocked] (eng6) (English) (Sports) - 1080P
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="6549306c83595c000815a696" group-title="Thể Thao" tvg-logo="https://s3.aynaott.com/storage/0a241a80bf51d2c3b3722531706ce086",NBC Sports
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hRNUo9n.png",More Than Sports TV (1080p) - 1080P
-https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-id="MidpenMediaCenterChannel28.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/RPJiolQ.png",Midpen Media Center Youth Education and Sports Channel 28 (720p) (eng6) (English) (Education) - 720P
+https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/mPGtwAP.png",NFL Channel (1080p) [Geo-blocked] (eng6) (English) (Sports) - 1080P
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/jZgcm4k.png",NHRA TV (1080p) (eng6) (English) (Sports) - 1080P
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Noticias Telemundo Ahora (1080p) [Geo-blocked] - 1080P
 https://pb-21qh1uz4mmkrs.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Nova Sport 2 HD CZ
-http://lb.wisp.cat/lb0/CZ_NOVA_SPORT2_HD/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" group-title="Thể Thao" tvg-logo="https://i.imgur.com/SLrjImc.png",More Than Sports TV (1080p) - 1080P
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/tsender57-dotcom/offline/refs/heads/main/logo/Logo%20OGI%20Bone.png",OFFLINE - VALENTINE VS MAITLAND [FOOTBALL]
 https://raw.githubusercontent.com/tsender57-dotcom/offline/refs/heads/main/logo/offline.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co/GJVSFNt/oman.png",OMAN SPORT
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Oneplay Sport 4 HD
-http://lb.wisp.cat/lb0/Oneplay_Sport_4_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="PGATour.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/J0TY9dG.png",PGA Tour (1080p) [Geo-blocked] (eng7) (English) (Sports) - 1080P
-https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hRNUo9n.png",More Than Sports TV (1080p) - 1080P
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Pluto TV E-Sports
 https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Polsat Canal 3 Sport HD
-http://lb.wisp.cat/lb0/PL_CANAL_SPORT3HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Polsat Sport 1 HD
-http://lb.wisp.cat/lb0/PL_POLSAT_SPORT_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Polsat Sport Fight_HD
-http://lb.wisp.cat/lb0/PL_Polsat_Sport_Fight_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Polsat Sport Premium PPV 4
-http://lb.wisp.cat/lb0/PL_Polsat_Sport_Premium_PPV4/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Premier Sport 1 HD CZ
-http://lb.wisp.cat/lb0/CZ_Premier_sport_1_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Premier Sport 2 HD CZ
-http://lb.wisp.cat/lb0/CZ_Premier_sport_2_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="PremierSports.ph@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/BURPHzI.png",Premier Sports (1080p) (eng7) (English) (Sports) - 1080P
-https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="PGATour.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/J0TY9dG.png",PGA Tour (1080p) [Geo-blocked] (eng7) (English) (Sports) - 1080P
+https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/z854PC3.png",MNB Sport (1080p) - 1080P
+https://live.mnb.mn/hls/mnb_sport.stream.m3u8
 #EXTINF:-1 tvg-id="539533" group-title="Thể Thao",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Premier Sport 3 HD CZ
-http://lb.wisp.cat/lb0/CZ_Premier_sport_3_HD/video.m3u8?token=AUSnMTD
+#EXTINF:-1 tvg-id="PremierSports.ph@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/BURPHzI.png",Premier Sports (1080p) (eng7) (English) (Sports) - 1080P
+https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="Premier Sports 2" group-title="Thể Thao",Premier Sports 2
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="PremierSports2.ph@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/UQeXWd2.png",Premier Sports 2 (1080p) (eng7) (English) (Sports) - 1080P
@@ -472,30 +434,12 @@ https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playl
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 #EXTINF:-1 tvg-id="407519" group-title="Thể Thao" tvg-logo="https://www.realmadrid.com/apple-icon-120x120.png",Real Madrid Tv 🇬🇧
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",RAI Sport+ HD
-http://lb.wisp.cat/lb0/RAI_SPORTplus_HD_IT/video.m3u8?token=AUSnMTD
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Roku Sports Channel (1080p) - 1080P
 https://d3ialx0k0mla2a.cloudfront.net/Roku_Sports_Channel.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",RTSV Sport HD CZ
-http://lb.wisp.cat/lb0/CZ_RTSV_Sport_HD/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="rete8sport" group-title="Thể Thao" tvg-logo="https://i.imgur.com/uUAjWlF.png",Rete 8 Sport
-https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
 #EXTINF:-1 tvg-id="Ryz.Sports.Network.us2" group-title="Thể Thao" tvg-logo="https://images.vizio.com/v4/btv/1/1736136178/1/267/150/0.jpg",Ryz Sports Network
 https://amg27125-amg27125c1-amgplt0022.playout.now3.amagi.tv/playlist/amg27125-amg27125c1-amgplt0022/playlist.m3u8?did=%7bADID%7d&iu=%7bIU%7d&channel_name=%7bCHANNEL_NAME%7d&gpp=%7bGPP%7d&ic=%7bIC%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&prodq=%7bPRODQ%7d&app_store_url=%7bAPP_STORE_URL%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&tv_ad_id=%7bTV_AD_ID%7d&app_name=%7bAPP_NAME%7d&gpp_sid=%7bGPP_SID%7d&us_privacy=%7bUSPRIVACY%7d&w=%7bWIDTH%7d&vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&schain=%7bSCHAIN%7d&skip=%7bSKIPPABLE%7d&ad_pos=%7bAD_POS%7d&device_make=%7bDEVICE_MAKE%7d&h=%7bHEIGHT%7d&is_lat=%7bIS_LAT%7d&pod_ad_slots=%7bPOD_AD_SLOTS%7d&content_livestream=%7bCONTENT_LIVESTREAM%7d&idtype=%7bIDTYPE%7d&inv_partner_domain=%7bINV_PARTNER_DOMAIN%7d&app_bundle=%7bAPP_BUNDLE%7d&coppa=%7bCOPPA%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDY0MTAzMDQ1M30
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",S Sport 2 HD
-http://lb.wisp.cat/lb0/TR_S_Sport_2_HD/video.m3u8?token=AUSnMTD
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Shooting Sports Life (1080p) - 1080P
 https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="SkyRacing2.au@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/TxQvFnQ.png",Sky Racing 2 (720p) (eng8) (English) (Sports) - 720P
-https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
-#EXTINF:-1 tvg-id="SkyRacing1.au@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/Hf0EiaW.png",Sky Racing 1 (720p) (eng8) (English) (Sports) - 720P
-https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sky Sport Premier League HD
-http://lb.wisp.cat/lb0/DE_Sky_Sport_Premier_League/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="427675" group-title="Thể Thao",Sky Sport Top Event DE
-http://lb.wisp.cat/lb0/DE_Sky_Sport_Top_Event/video.m3u8?token=AUSnMTD
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sky Sports F1 HD UK
-http://lb.wisp.cat/lb0/Sky_Sport_F1_HD_UK/video.m3u8?token=AUSnMTD
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e",speed sports 1
 https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="76" group-title="Thể Thao" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/sport-fishing-tv.png",Sport Fishing TV
@@ -503,40 +447,42 @@ https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
 https://streams2.sofast.tv/ptnr-yupptv/title-SPORT-FISHING-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8?hdnts=st%3D1769558009~exp%3D1769579609~acl%3D%21%2A%2Fptnr-yupptv%2Ftitle-SPORT-FISHING-TV-ENG_yupptv%2Fv1%2Fmaster%2F611d79b11b77e2f571934fd80ca1413453772ac7%2Feea68b79-bfe2-451e-a227-d637a5b9548a%2F%2A%21%2Fpayload%2Fyupptvott_5_-1_7c03c72952b44aa4_US_128.24.160.230_yuppfast_2_channel_76_-1%2F%2A~data%3Dyupptvott_5_-1_7c03c72952b44aa4_US_128.24.160.230_yuppfast_2_channel_76_-1~hmac%3Dbd904b22ca6eceb12f393d304bde559d0efb33a8f4037c87c87ebe90640e5143
+#EXTINF:-1 tvg-id="rete8sport" group-title="Thể Thao" tvg-logo="https://i.imgur.com/uUAjWlF.png",Rete 8 Sport
+https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyRacing2.au@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/TxQvFnQ.png",Sky Racing 2 (720p) (eng8) (English) (Sports) - 720P
+https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",SPORT ITALIA
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/1280x720_2560800/chunklist.m3u8
-#EXTINF:-1 tvg-id="Sportitalia.it@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/0CJGGgd.png",Sport Italia (1080p) (ita1) (Italian) (Sports) - 1080P
-https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",SPORT ITALIA 🇮🇹
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/amRdirect/ads_pod_type=playerpage_midroll&ads_env=prod&ads_ppid=&ads_rtvid=271861&ads_streaming_id=4f185419-74f6-4564-8ea9-4cdc60746e2f&ads_amagi_channel=781&ads_device_type=web&ads_device_model=&ads_device_year=&ads_player_width=&ads_rtv_content_language=ita&ads_market=it&ads_rtv_content_id=3741&ads_device_make=&ads_user_type=visitor&ads_content_classification=6&ads_gdpr_consent=&ads_device_lmt=1&ads_player_height=&uid=1gnmqg5gu-qsvc-bfo-gaq3-3dgjgexshpe/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/1920x1080_4540800/chunklist.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/0CJGGgd.png",Sport Italia (1080p) (ita1) (Italian) (Sports) - 1080P
+https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Sport Outdoor TV (EU)
 https://gto2000-sportoutdoortv-1-eu.xiaomi.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sport5 🇮🇱
-https://rgelive.akamaized.net/hls/live/2043095/live3/playlist.m3u8
 #EXTINF:-1 tvg-id="sportitalia" group-title="Thể Thao" tvg-logo="https://i.imgur.com/hu56Ya5.png",Sportitalia Plus
 https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sport5 🇮🇱
+https://rgelive.akamaized.net/hls/live/2043095/live3/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyRacing1.au@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/Hf0EiaW.png",Sky Racing 1 (720p) (eng8) (English) (Sports) - 720P
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Sportoutdoor.tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Solocalcio.it.it" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/405-sisolocalciohd.png",SPORTITALIA SOLOCALCIO
-#EXTSIZE: Medium
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="672a69a5873afb52c5fc1497" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/4f11d7b4-99e6-447e-b517-10dbb827a67c",Sports Fishing
 https://amg00585-amg00585c12-sportstribal-emea-5521.playouts.now.amagi.tv/playlist/amg00585-sportstribaltvfast-sportsfishing-sportstribalemea/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sports Fishing TV
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao",Sports Grid
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00315-sportsgrid-sportsgrid-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sports Fishing TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao",Sports Grid
 https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/sportsplus/logo/71403161-8f04-41b0-87dc-cd47d12767f2",SportsGrid
 https://sportsgrid-tribal.amagi.tv/hls/amagi_hls_data_sportstri-sportsgrid-sportstribal/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao",Sportsgrid
 https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300031OT_20250616T221644SQUARE.png",SportsGrid
-https://jmp2.uk/stvp-USBA300031OT
 #EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao",Sportsgrid
 https://sportsgrid-lg.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Thể Thao" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300031OT_20250616T221644SQUARE.png",SportsGrid
+https://jmp2.uk/stvp-USBA300031OT
 #EXTINF:-1 tvg-id="SportsGrid.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/ulGKX30.png",SportsGrid (1080p) - 1080P
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Sportsgrid (CA) Geo
@@ -545,76 +491,76 @@ https://sportsgrid-lg-ca.amagi.tv/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sportsgridin-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Sportsgrid (AU)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00315-sportsgrid-sportsgrid-lgau/playlist.m3u8
+#EXTINF:-1 tvg-id="Solocalcio.it.it" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/Logos/405-sisolocalciohd.png",SPORTITALIA SOLOCALCIO
+#EXTSIZE: Medium
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+https://origin-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Sportsgrid (US) Geo
 https://sportsgrid-lg-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://images.vizio.com/v4/btv/1/1735727939/1/267/150/0.jpg",SportsGrid Live
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-sportsgrid-vizio/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mjk1MTA5OTAzM30
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sportsgrid (US) alt
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/sportsgri-sportsgrid-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Stadium.us@SD" group-title="Thể Thao" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Stadium_%28sports_network%29_logo.svg/960px-Stadium_%28sports_network%29_logo.svg.png",Stadium (720p) (eng8) (English) (Sports) - 720P
 https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",STAR_SPORTS_1
 https://starsportshindiii.pages.dev/720p.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Sportsgrid (US) alt
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/sportsgri-sportsgrid-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Strongman.us@UK" group-title="Thể Thao" tvg-logo="https://i.imgur.com/bVQBF6R.png",Strongman (720p) (eng8) (English) (Sports) - 720P
 https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Strongman.us@Germany" group-title="Thể Thao" tvg-logo="https://i.imgur.com/bVQBF6R.png",Strongman Champions League (720p) (deu2) (German) (Sports) - 720P
 https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SwerveSports.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/GT0Yi2T.png",Swerve Combat (1080p) (eng8) (English) (Sports) - 1080P
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="suspilnesport" group-title="Thể Thao" tvg-logo="https://i.imgur.com/16IhU0M.png",Suspilne Sport
-http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",T2 Tennis Channel (Geo)
 https://ttc-tennischannelus-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneSport.ua@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/16IhU0M.png",Suspilne. Sport (1080p) [Geo-blocked] (ukr1) (Ukrainian) (Sports) - 1080P
-https://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
-#EXTINF:-1 tvg-id="Tap Sports" group-title="Thể Thao",Tap Sports
-https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Telemundo Accion (1080p) - 1080P
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Telemundo Noticias Ahora (1080p) - 1080P
-https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="Tap Sports" group-title="Thể Thao",Tap Sports
+https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Telemundo Romance (1080p) - 1080P
 https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Telemundo Noticias Ahora (1080p) - 1080P
+https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",TELEMUNDO 🇲🇽
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:-1 tvg-id="TeleplaySureste.mx@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/MeV5N08.png",Teleplay Sureste (720p) - 720P
-https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
+#EXTINF:-1 tvg-id="suspilnesport" group-title="Thể Thao" tvg-logo="https://i.imgur.com/16IhU0M.png",Suspilne Sport
+http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 #EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" group-title="Thể Thao" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s60316_dark_360w_270h.png",Tennis Channel
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="TennisChannel.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/tsljAnY.png",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="TeletrakTV.cl@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/NoJvlig.png",Teletrak (720p) (spa6) (Spanish) (Sports) - 720P
-https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SuspilneSport.ua@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/16IhU0M.png",Suspilne. Sport (1080p) [Geo-blocked] (ukr1) (Ukrainian) (Sports) - 1080P
+https://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 #EXTINF:-1 tvg-id="CHBA22000080G" group-title="Thể Thao" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA22000080G_20251125T102207SQUARE.png",Tennis Channel
 https://jmp2.uk/stvp-CHBA22000080G
 #EXTINF:-1 tvg-id="ATBA2200008XN" group-title="Thể Thao" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA2200008XN_20251125T100519SQUARE.png",Tennis Channel
 https://jmp2.uk/stvp-ATBA2200008XN
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Tennis Channel 2 (1080p) [Geo-blocked] - 1080P
 https://pb-vuh0zokcxo4al.akamaized.net/T2.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Tennis Channel Germany (720p) - 720P
-https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleplaySureste.mx@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/MeV5N08.png",Teleplay Sureste (720p) - 720P
+https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Tennis Plus
 https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Tennis Channel Germany (720p) - 720P
+https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="687a783e928ee2ca866b7faa" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/5db9d9c0-666f-4153-a55b-0de074aba0c7",Tennis TV
 https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis.Dummy.us" group-title="Thể Thao",Tennis+
-https://amg01935-amg01935c1-amgplt0352.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01935-amg01935c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Tennis+ (1080p) - 1080P
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Tennis.Dummy.us" group-title="Thể Thao",Tennis+
+https://amg01935-amg01935c1-amgplt0352.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01935-amg01935c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Tianjin Sports
 http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7_nzGStv6nX6FuEt6h62fcVuKQnsMXNDidA&usqp=CAU",TNT SPORT 1
 https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/Tnt1.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7_nzGStv6nX6FuEt6h62fcVuKQnsMXNDidA&usqp=CAU",TNT SPORT 3
 https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/Tnt3.m3u8
-#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" group-title="Thể Thao",TNT Sports 1 HD 🇬🇧
-http://s.only4.tv/5597/index.m3u8?token=jZqqvnnqCs
-#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" group-title="Thể Thao",TNT Sports 2 HD 🇬🇧
-http://s.only4.tv/7915/index.m3u8?token=jZqqvnnqCs
-#EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" group-title="Thể Thao",TNT Sports 3 HD 🇬🇧
-http://s.only4.tv/5594/index.m3u8?token=jZqqvnnqCs
+#EXTINF:-1 tvg-id="TeletrakTV.cl@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/NoJvlig.png",Teletrak (720p) (spa6) (Spanish) (Sports) - 720P
+https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:beIN Sport 1
 https://bot-sport.aykara463.workers.dev/androstreamlivebs1.m3u8
+#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" group-title="Thể Thao",TNT Sports 1 HD 🇬🇧
+http://s.only4.tv/5597/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:beIN Sport 1
 https://andro.3749206.xyz/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:beIN Sport 1
@@ -623,10 +569,14 @@ https://andro.3749206.xyz/checklist/androstreamlivebiraz1.m3u8
 https://bot-sport.aykara463.workers.dev/androstreamlivees1.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Euro Sport 1
 https://andro.3749206.xyz/checklist/androstreamlivees1.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Euro Sport 2
-https://bot-sport.aykara463.workers.dev/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" group-title="Thể Thao",TNT Sports 2 HD 🇬🇧
+http://s.only4.tv/7915/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Euro Sport 2
 https://andro.3749206.xyz/checklist/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Euro Sport 2
+https://bot-sport.aykara463.workers.dev/androstreamlivees2.m3u8
+#EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" group-title="Thể Thao",TNT Sports 3 HD 🇬🇧
+http://s.only4.tv/5594/index.m3u8?token=jZqqvnnqCs
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:S Sport 1
 https://bot-sport.aykara463.workers.dev/androstreamlivess1.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:S Sport 1
@@ -636,9 +586,9 @@ https://bot-sport.aykara463.workers.dev/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:S Sport 2
 https://andro.3749206.xyz/checklist/androstreamlivess2.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Smart Sport 1
-https://bot-sport.aykara463.workers.dev/androstreamlivesm1.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Smart Sport 1
 https://andro.3749206.xyz/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Smart Sport 1
+https://bot-sport.aykara463.workers.dev/androstreamlivesm1.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Smart Sport 2
 https://bot-sport.aykara463.workers.dev/androstreamlivesm2.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Smart Sport 2
@@ -649,36 +599,36 @@ https://bot-sport.aykara463.workers.dev/androstreamlivets.m3u8
 https://andro.3749206.xyz/checklist/androstreamlivets.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 1
 https://bot-sport.aykara463.workers.dev/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 1
-https://andro.3749206.xyz/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 2
-https://bot-sport.aykara463.workers.dev/androstreamlivets2.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 2
 https://andro.3749206.xyz/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 3
-https://andro.3749206.xyz/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 2
+https://bot-sport.aykara463.workers.dev/androstreamlivets2.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 1
+https://andro.3749206.xyz/checklist/androstreamlivets1.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 3
 https://bot-sport.aykara463.workers.dev/androstreamlivets3.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 4
-https://bot-sport.aykara463.workers.dev/androstreamlivets4.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 3
+https://andro.3749206.xyz/checklist/androstreamlivets3.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 4
 https://andro.3749206.xyz/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg",TR:Tivibu Sport 4
+https://bot-sport.aykara463.workers.dev/androstreamlivets4.m3u8
+#EXTINF:-1 tvg-id="TraceSportStars.fr" group-title="Thể Thao" tvg-logo="https://i.imgur.com/FabFP5A.png",Trace Sport Stars (Australia) (1080p) - 1080P
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="430249" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/sportsplus/logo/234a42b4-2768-4c10-99e8-454ef31031da",TRACE Sport Stars
 https://tracetv-tracesportstar-sportstribal.amagi.tv/hls/amagi_hls_data_tracetvAA-trace-sportstars-sportstribal/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="430249" group-title="Thể Thao" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN8000085E_20250910T004955SQUARE.png",TRACE Sport Stars
 https://jmp2.uk/stvp-IN8000085E
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (AU)
 https://tracetv-tracesportstar-lgau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceSportStars.fr" group-title="Thể Thao" tvg-logo="https://i.imgur.com/FabFP5A.png",Trace Sport Stars (Australia) (1080p) - 1080P
-https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (CH) Geo
 https://trace-sportstars-lg-ch.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (BR)
-https://tracetv-tracesportsstar-lgbr.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (IT) Geo
 https://trace-sportstars-lg-it.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (DE) Geo
 https://trace-sportstars-lg-de.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (BR)
+https://tracetv-tracesportsstar-lgbr.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="988" group-title="Thể Thao" tvg-logo="http://epg.51zmt.top:8000/tb1/gt/TRACESportStars.png",Trace Sports
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sport Stars (UK) Geo
@@ -687,26 +637,18 @@ https://trace-sportstars-lg-uk.amagi.tv/playlist.m3u8
 https://lightning-tracesportstars-xiaomi.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="305.myTV" group-title="Thể Thao" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/Trace_Sports_Stars.svg/revision/latest?cb=20191113143747",Trace Sports Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",TSN The Ocho (CA) Geo
+https://amg00089-bellmedia-amg00089c11-lg-ca-3226.playouts.now.amagi.tv/playlist/amg00089-bellmediafast-tsntheocho-lgca/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sports Stars (Asia)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-tracesportsstar-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Trace Sports Stars alt
 https://tracetv-tracesportstars-xiaomi.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",TSN The Ocho (CA) Geo
-https://amg00089-bellmedia-amg00089c11-lg-ca-3226.playouts.now.amagi.tv/playlist/amg00089-bellmediafast-tsntheocho-lgca/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ1VJ8fS-Oh63MRSY0_9NSxm457-gypcqjOA&s",TVRI SPORT
-https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD-avc1_900000=10002-mp4a_96000=20002.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ibb.co.com/z5JhjJ0/TVRISPORT.png",TVRI Sport
-https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
-#EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" group-title="Thể Thao" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg",TVS Bowling Network (720p) (eng9) (English) (Sports) - 720P
-https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
 #EXTINF:-1 tvg-id="TVSSports.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/Lwwq62E.png",TVS Sports (720p) [Not 24/7] - 720P
 https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
-#EXTINF:-1 tvg-id="TVSSportsBureau.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/pXOyNEy.png",TVS Sports Bureau (720p) - 720P
-https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
+#EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" group-title="Thể Thao" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg",TVS Bowling Network (720p) (eng9) (English) (Sports) - 720P
+https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
 #EXTINF:-1 tvg-id="TVSWomenSports.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/8hC4PfF.png",TVS Women Sports (720p) - 720P
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://iili.io/q18FqZl.md.jpg",TVRI Sport
-https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="GBBD3100001A8" group-title="Thể Thao" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3100001A8_20250722T005745SQUARE.png",U&Transport
 https://jmp2.uk/stvp-GBBD3100001A8
 #EXTINF:-1 tvg-id="Unbeaten.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/LmkNt3v.png",Unbeaten Sports Channel (1080p) (eng9) (English) (Sports) - 1080P
@@ -730,10 +672,10 @@ https://amg01269-amg01269c1-yupptv-us-5319.playouts.now.amagi.tv/playlist/amg012
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Willow Sports (Geo)
 https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://images.vizio.com/v4/btv/1/1736095049/1/267/150/0.jpg",Women's Sports Network
-https://womensnetwork-vizio.amagi.tv/hls/amagi_hls_data_vizioAAAA-womensnetwork-vizio/CDN/playlist.m3u8?device[did]=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk5NDcwMTYwMH0
 #EXTINF:-1 tvg-id="WomensSportsNetwork.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/rhIwUcQ.png",Women's Sports Network (1080p) - 1080P
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://images.vizio.com/v4/btv/1/1736095049/1/267/150/0.jpg",Women's Sports Network
+https://womensnetwork-vizio.amagi.tv/hls/amagi_hls_data_vizioAAAA-womensnetwork-vizio/CDN/playlist.m3u8?device[did]=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk5NDcwMTYwMH0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",World Of Free Sport (AT)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-worldoffreespor-lgat/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",World of Free Sport (CH)
@@ -744,10 +686,10 @@ https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8?che
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-worldoffreespor-lgde/playlist.m3u8
 #EXTINF:-1 tvg-id="6675bbd47620a64769e3aaa7" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/sportsplus/logo/ef4c576d-49fb-4997-afe1-55f0b11d7982",World of Freesports
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01866-mainstreammedia-freesportsinc-sportstribal/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/lta5Mog.png",World of Freesports
-https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="WorldofFreesports.de@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/lta5Mog.png",World of Freesports (1080p) - 1080P
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/lta5Mog.png",World of Freesports
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/77aa6871-a13f-470b-a2d5-ca5650f63323-width200-quality90.jpeg",World of Freesports (1080p) - 1080P
 https://rakutenaa-mainstreammediafreesportsintl-rakuten-t7dc0.amagi.tv/playlist/rakutenAA-mainstreammediafreesportsintl-rakuten/playlist.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.imgur.com/lta5Mog.png",World of Freesports (1080p) - 1080P
@@ -758,23 +700,21 @@ https://jmp2.uk/stvp-ATBD5000002B1
 https://jmp2.uk/stvp-CHBD5000001T0
 #EXTINF:-1 tvg-id="DEBD5000002EW" group-title="Thể Thao" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD5000002EW_20250107T024757SQUARE.png",World of Freesports - WoF
 https://jmp2.uk/stvp-DEBD5000002EW
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",X SPORT 🇷🇺
-http://iptv.prosto.tv:7000/ch109/video.m3u8
-#EXTINF:-1 tvg-id="xsport" group-title="Thể Thao" tvg-logo="https://i.imgur.com/CHDcfrT.png",XSport Ⓢ
-http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3.aynaott.com/storage/e1749cf3040f11c63e722c941f213927",Xtream Sports
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Yahoo! Sports Network (1080p) - 1080P
+https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
 #EXTINF:-1 tvg-id="40" group-title="Thể Thao" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/xtrem-sports.png",Xtrem sports
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=YuppTV/7.18.1 (Linux;Android 16) ExoPlayerLib/2.19.1
 https://streams2.sofast.tv/ptnr-yupptv/title-XTREM-SPORTS-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Yahoo! Sports Network (1080p) - 1080P
-https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
+#EXTINF:-1 tvg-id="xsport" group-title="Thể Thao" tvg-logo="https://i.imgur.com/CHDcfrT.png",XSport Ⓢ
+http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",X SPORT 🇷🇺
+http://iptv.prosto.tv:7000/ch109/video.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Ziggo Sport 1 ¹⁰⁸⁰ᵖ
 http://lemon.catchmeifyo.com:8000/9301834947/1675514161/16307
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Ziggo Sport 2 ¹⁰⁸⁰ᵖ
-http://lemon.catchmeifyo.com:8000/9301834947/1675514161/16335
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Ziggo Sport 3 ¹⁰⁸⁰ᵖ
 http://lemon.catchmeifyo.com:8000/9301834947/1675514161/16336
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",Ziggo Sport 4 ¹⁰⁸⁰ᵖ
@@ -793,42 +733,36 @@ https://bwifi.my.id/5menit.mp4?m=laligarealbetisrealmadrid_1777082100.0
 https://bwifi.my.id/5menit.mp4?m=laliga22025_1777080120.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X963986.jpg",🇮🇩 ⏳ 20:30-22:25 WIB - LaLiga : Barcelona Vs Celta Vigo
 https://bwifi.my.id/5menit.mp4?m=laligabarcelonaceltavigo_1777062600.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 20:30-22:25 WIB - LaLiga 2025/26: BAR Vs CEL
-https://bwifi.my.id/5menit.mp4?m=laliga202526barcel_1777062600.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_99.png",📺 ⏳ 20:00-22:00 WIB - Bundesliga
-https://bwifi.my.id/5menit.mp4?m=bundesliga_1777060800.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_101.png",📺 ⏳ 21:30-23:30 WIB - Bundesliga 2025/26: BMG Vs M05
-https://bwifi.my.id/5menit.mp4?m=bundesliga202526bmgm_1777066200.0
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Love Pets (1080p) - 1080P
 https://d31r8y66tn175.cloudfront.net/Love_Pets.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí",Love Pets (1080p) - 1080P
 https://rakutenaa-blueskyent-lovepetsemea-rakuten-ikc4q.amagi.tv/playlist/rakutenAA-blueskyent-lovepetsemea-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="DraftKingsNetwork.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/SFYhgrt.png",DraftKings Network (1080p) (eng3) (English) (Sports) - 1080P
 https://d2obyvq5go60aw.cloudfront.net/DraftKings_Network.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_101.png",📺 ⏳ 21:30-23:30 WIB - Bundesliga 2025/26: BMG Vs M05
+https://bwifi.my.id/5menit.mp4?m=bundesliga202526bmgm_1777066200.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_99.png",📺 ⏳ 20:00-22:00 WIB - Bundesliga
+https://bwifi.my.id/5menit.mp4?m=bundesliga_1777060800.0
 #EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn.png",ESPN (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/66372
-#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn.png",ESPN (x)
-http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/99624
 #EXTINF:-1 tvg-id="ESPN.HD.us2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn.png",ESPN (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/14197
-#EXTINF:-1 tvg-id="Canal.ESPN.2.(Bolivia).ar" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn-2.png",ESPN 2 (x)
-http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/99623
+#EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn.png",ESPN (x)
+http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/99624
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 20:30-22:25 WIB - LaLiga 2025/26: BAR Vs CEL
+https://bwifi.my.id/5menit.mp4?m=laliga202526barcel_1777062600.0
 #EXTINF:-1 tvg-id="ESPN2.HD.us2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn-2.png",ESPN 2 (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/2210
 #EXTINF:-1 tvg-id="FS2.HD.us2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/fox-sports-2.png",Fox Sports 2 (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/1847
+#EXTINF:-1 tvg-id="Canal.ESPN.2.(Bolivia).ar" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/espn-2.png",ESPN 2 (x)
+http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/99623
 #EXTINF:-1 tvg-id="68af5411356f6fb90655e8d0" group-title="Thể Thao" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/aef93e60-809c-4253-8a6f-012ad4a18842",Golf Network
 https://amg26268-amg26268c12-freelivesports-emea-9477.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg26268-sportsstudio-golfnetworkchannel-freelivesportsemea/cb543d19796c64899ed43d64d3ef49a7f92e04fd242fd72b6fb4559f65bd460be3c082dcee55ef765d970dca350e3f550e349f48c37e0392dc67a950627d0a7d9a9db0668d9b400be48b592d79b27219339d3431e8c1c7a0b8997b72e719903b6234ed1b63573c94cf78974427a0a0965fb21ba19ba8247b221a0ab56d47d5a24a9b27d67cdb3003e7ce8a31e5067d7bae289d1f0ecb9ae92edb01d936a40befc7b2d78a4ee8a8ab4bcf2bc17b5a167233c8d839bfc05f80f6b9266ad2216617462786d9f3f42d6dd113a33d410a4012034c4fa48a42e62c955185d4125a4dbd3e/174/1920x1080_3500000/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao",GolfPass (1080p) - 1080P - 1080P - 1080P - 1080P - 1080P - 1080P - 1080P - 1080P - 1080P - 1080P - 1080P
 https://d2icntm6fhxrry.cloudfront.net/master_5.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://golfkingdom.net/wp-content/uploads/2022/04/Golf-Kingdom-rd.jpg",Golf Kingdom
-https://30a-tv.com/feeds/720p/53.m3u8
 #EXTINF:-1 tvg-id="RacerSelect.us@SD" group-title="Thể Thao" tvg-logo="https://i.imgur.com/CurtYvn.png",RACER Select (1080p) (eng7) (English) (Sports) - 1080P
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Setanta Sports 2
-https://stream8.cinerama.uz/1264/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao",Setanta Sports 1
-https://stream8.cinerama.uz/1263/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/tennis-channel.png",Tennis Channel (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/20184
 #EXTINF:-1 tvg-id="TSN.1.ca2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/tsn-1.png",TSN 1 (x)
@@ -837,6 +771,8 @@ http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/47440
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/57292
 #EXTINF:-1 tvg-id="TSN.2.ca2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/tsn-2.png",TSN 2 (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/16129
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://golfkingdom.net/wp-content/uploads/2022/04/Golf-Kingdom-rd.jpg",Golf Kingdom
+https://30a-tv.com/feeds/720p/53.m3u8
 #EXTINF:-1 tvg-id="TSN.2.ca2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/tsn-2.png",TSN 2 (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/47442
 #EXTINF:-1 tvg-id="TSN.2.ca2" group-title="Thể Thao" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tsn-2-ca.png?raw=true",TSN 2 1tv.
@@ -855,10 +791,14 @@ http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/57467
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/16131
 #EXTINF:-1 tvg-id="USA.Network.HD.us2" group-title="Thể Thao" tvg-logo="https://raw.githubusercontent.com/lamtung16/iptv/refs/heads/main/logos/usa-network.png",USA Network (x)
 http://tvmate.icu:8080/sales@dellerstechshop.ca/sales@4889/10252
-#EXTINF:-1 tvg-id="W14DKD5.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/D4mZ8ll.png",W14DK-D 14.5 All Sports Television Network
-https://2-fss-2.streamhoster.com/pl_118/204972-2205186-1/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw7to9oKZvI7bm3HxTd8dF_dfnQJUKJm3m6A&s",ช่อง BeIN Sports XTRA
 https://bein-xtra-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="W14DKD5.us" group-title="Thể Thao" tvg-logo="https://i.imgur.com/D4mZ8ll.png",W14DK-D 14.5 All Sports Television Network
+https://2-fss-2.streamhoster.com/pl_118/204972-2205186-1/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Setanta Sports 1
+https://stream8.cinerama.uz/1263/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thể Thao",Setanta Sports 2
+https://stream8.cinerama.uz/1264/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWJk2LYhCjJYZmyJxwDIWVbjnIeRF0jHYVrQ&s",ช่อง SportsGrid
 https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://i.ytimg.com/vi/mw5gJifg1G0/hqdefault.jpg",ช่อง SportsGrid
@@ -867,22 +807,22 @@ https://sportsgrid-plex.amagi.tv/playlist.m3u8
 https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TraceSSLogo.png/1200px-TraceSSLogo.png",ช่อง Trace Sports Stars
 https://tracesportstars-freetv.amagi.tv/hls/amagi_hls_data_tracetvAA-trace-sportstars-freetv/CDN/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/beINSPORTS_2022_IVP_LAND_1280x720.jpg",🇮🇩 ⏳ 00:52-03:00 WIB - LaLiga 2 : Cordoba Vs Mirandes
-https://bwifi.my.id/5menit.mp4?m=laliga2cordobamirandes_1774659120.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000557X932864.jpg",🇮🇩 ⏳ 00:25-02:30 WIB - LaLiga 2025/26
-https://bwifi.my.id/5menit.mp4?m=laliga2025_1774139100.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956281.jpg",🇮🇩 ⏳ 02:55-05:00 WIB - LaLiga : Sevilla Vs Valencia
 https://bwifi.my.id/5menit.mp4?m=laligasevillavalencia_1774148100.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000557X937545.jpg",🇮🇩 ⏳ 02:52-05:00 WIB - LaLiga 2 2025/26
 https://bwifi.my.id/5menit.mp4?m=laliga22025_1774147920.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956285.jpg",🇮🇩 ⏳ 02:55-05:00 WIB - LaLiga : Real Madrid Vs Atletico Madrid
-https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774234500.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/beINSPORTS_2022_IVP_LAND_1280x720.jpg",🇮🇩 ⏳ 00:52-03:00 WIB - LaLiga 2 : Cordoba Vs Mirandes
+https://bwifi.my.id/5menit.mp4?m=laliga2cordobamirandes_1774659120.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000557X932864.jpg",🇮🇩 ⏳ 00:25-02:30 WIB - LaLiga 2025/26
+https://bwifi.my.id/5menit.mp4?m=laliga2025_1774139100.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000557X937545.jpg",🇮🇩 ⏳ 02:52-05:00 WIB - LaLiga 2 2025/26
 https://bwifi.my.id/5menit.mp4?m=laliga22025_1774320720.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/beINSPORTS3_IVP_LAND_1280x720.jpg",🇮🇩 ⏳ 14:00-16:00 WIB - TGL S2 : Los Angeles Golf Club Vs Jupiter Links Golf Club
-https://bwifi.my.id/5menit.mp4?m=tgls2losangelesgolfclubjupiterlinksgolfclub_1774447200.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956285.jpg",🇮🇩 ⏳ 02:55-05:00 WIB - LaLiga : Real Madrid Vs Atletico Madrid
+https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774234500.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/beINSPORTS3_IVP_LAND_1280x720.jpg",🇮🇩 ⏳ 15:00-17:00 WIB - TGL S2 : Jupiter Links Golf Club Vs Los Angeles Golf Club
 https://bwifi.my.id/5menit.mp4?m=tgls2jupiterlinksgolfclublosangelesgolfclub_1774364400.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/beINSPORTS3_IVP_LAND_1280x720.jpg",🇮🇩 ⏳ 14:00-16:00 WIB - TGL S2 : Los Angeles Golf Club Vs Jupiter Links Golf Club
+https://bwifi.my.id/5menit.mp4?m=tgls2losangelesgolfclubjupiterlinksgolfclub_1774447200.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 18:00-19:50 WIB - LaLiga 2025/26: SEV Vs VAL
 https://bwifi.my.id/5menit.mp4?m=laliga202526sevval_1774461600.0
 #EXTINF:-1 tvg-id="beInSports1.id" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 15:30-17:25 WIB - LaLiga 2025/26: GIR Vs ATH [BEIN SPORT XTRA]
@@ -897,10 +837,10 @@ https://bwifi.my.id/5menit.mp4?m=laligaathleticbilbaorealbetis_1774548000.0
 https://bwifi.my.id/5menit.mp4?match=laliga202526barsev_1773770400.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 19:00-21:00 WIB - LaLiga 2025/26: OSA Vs GIR
 https://bwifi.my.id/5menit.mp4?m=laliga202526osagir_1774638000.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956297.jpg",🇮🇩 ⏳ 18:00-20:00 WIB - LaLiga : Real Madrid Vs Atletico Madrid
-https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774375200.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956299.jpg",🇮🇩 ⏳ 18:00-19:55 WIB - LaLiga : Sevilla Vs Valencia
 https://bwifi.my.id/5menit.mp4?m=laligasevillavalencia_1774202400.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956297.jpg",🇮🇩 ⏳ 18:00-20:00 WIB - LaLiga : Real Madrid Vs Atletico Madrid
+https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774375200.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 19:50-21:45 WIB - LaLiga 2025/26: RMA Vs ATM
 https://bwifi.my.id/5menit.mp4?m=laliga202526rmaatm_1774554600.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956296.jpg",🇮🇩 ⏳ 19:00-21:00 WIB - LaLiga : Osasuna Vs Girona
@@ -911,32 +851,32 @@ https://bwifi.my.id/5menit.mp4?m=laligabarcelonarayovallecano_1774209300.0
 https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774554600.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956294.jpg",🇮🇩 ⏳ 20:00-21:50 WIB - LaLiga : Barcelona Vs Rayo Vallecano
 https://bwifi.my.id/5menit.mp4?m=laligabarcelonarayovallecano_1774382400.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956297.jpg",🇮🇩 ⏳ 21:00-00:50 WIB - LaLiga : Real Madrid Vs Atletico Madrid
-https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774299600.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 21:00-23:00 WIB - LaLiga 2025/26: RMA Vs ATM
-https://bwifi.my.id/5menit.mp4?m=laliga202526rmaatm_1774299600.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956279.jpg",🇮🇩 ⏳ 22:10-02:40 WIB - LaLiga : Espanyol Vs Getafe
 https://bwifi.my.id/5menit.mp4?m=laligaespanyolgetafe_1774131000.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956283.jpg",🇮🇩 ⏳ 22:10-02:40 WIB - LaLiga : Celta Vigo Vs Alaves
-https://bwifi.my.id/5menit.mp4?m=laligaceltavigoalaves_1774217400.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 21:00-23:00 WIB - LaLiga 2025/26: RMA Vs ATM
+https://bwifi.my.id/5menit.mp4?m=laliga202526rmaatm_1774299600.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956297.jpg",🇮🇩 ⏳ 21:00-00:50 WIB - LaLiga : Real Madrid Vs Atletico Madrid
+https://bwifi.my.id/5menit.mp4?m=laligarealmadridatleticomadrid_1774299600.0
 #EXTINF:-1 tvg-id="beInSports1.id" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 22:00-23:50 WIB - LaLiga 2025/26: ALA Vs VIL [BEIN SPORT XTRA]
 https://bwifi.my.id/5menit.mp4?match=laliga202526alavil_1773784800.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 22:50-00:40 WIB - LaLiga Archive: BAR Vs ESP
 https://bwifi.my.id/5menit.mp4?m=laligaarchivebaresp_1774479000.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X955251.jpg",🇮🇩 ⏳ 22:50-02:30 WIB - LaLiga Archive: Barcelona Vs Espanyol - 2012/13
-https://bwifi.my.id/5menit.mp4?m=laligaarchivebarcelonaespanyol2012_1774565400.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 22:50-00:40 WIB - LaLiga Archive: BAR Vs ESP
-https://bwifi.my.id/5menit.mp4?m=laligaarchivebaresp_1774565400.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X956283.jpg",🇮🇩 ⏳ 22:10-02:40 WIB - LaLiga : Celta Vigo Vs Alaves
+https://bwifi.my.id/5menit.mp4?m=laligaceltavigoalaves_1774217400.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X955236.jpg",🇮🇩 ⏳ 22:50-02:55 WIB - LaLiga Archive: Barcelona Vs Athletic Bilbao - 2012/13
 https://bwifi.my.id/5menit.mp4?m=laligaarchivebarcelonaathleticbilbao2012_1774392600.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 22:50-00:40 WIB - LaLiga Archive: BAR Vs ESP
+https://bwifi.my.id/5menit.mp4?m=laligaarchivebaresp_1774565400.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X955251.jpg",🇮🇩 ⏳ 22:50-02:30 WIB - LaLiga Archive: Barcelona Vs Espanyol - 2012/13
+https://bwifi.my.id/5menit.mp4?m=laligaarchivebarcelonaespanyol2012_1774565400.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000286X955251.jpg",🇮🇩 ⏳ 22:50-02:55 WIB - LaLiga Archive: Barcelona Vs Espanyol - 2012/13
 https://bwifi.my.id/5menit.mp4?m=laligaarchivebarcelonaespanyol2012_1774479000.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 23:00-00:50 WIB - LaLiga Archive: ATM Vs RAY
 https://bwifi.my.id/5menit.mp4?m=laligaarchiveatmray_1774306800.0
-#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 23:00-00:52 WIB - LaLiga Archive: BAR Vs OSA
-https://bwifi.my.id/5menit.mp4?m=laligaarchivebarosa_1774652400.0
 #EXTINF:-1 tvg-id="SPOTV.id" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_307.png",📺 ⏳ 06:45-09:20 WIB - 2026 LIV Golf: Singapore [SPOTV PRIME KR]
 https://bwifi.my.id/5menit.mp4?match=2026livgolfsingapore_1773729900.0
+#EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_309.png",🇮🇩 ⏳ 23:00-00:52 WIB - LaLiga Archive: BAR Vs OSA
+https://bwifi.my.id/5menit.mp4?m=laligaarchivebarosa_1774652400.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://mncvision.id/userfiles/image/channel/channel_98.png",📺 ⏳ 19:45-21:45 WIB - Bundesliga Big Match
 https://bwifi.my.id/5menit.mp4?m=bundesligabigmatch_1774640700.0
 #EXTINF:-1 tvg-id="" group-title="Thể Thao" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/W-Sport_V1_IVP_LAND_1280x720.jpg",📺 ⏳ 18:00-20:00 WIB - Serie a Women 25/26
