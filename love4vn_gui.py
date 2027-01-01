@@ -269,6 +269,7 @@ class ToolGUI:
         self.stop_btn.pack(side="left", padx=6)
         ttk.Button(actions, text="打开工作目录", command=self._open_workdir).pack(side="left", padx=6)
         ttk.Button(actions, text="检查依赖", command=self.check_deps).pack(side="left", padx=6)
+        ttk.Button(actions, text="安装依赖", command=self.install_deps).pack(side="left", padx=6)
         ttk.Button(actions, text="清空日志", command=self._clear_log).pack(side="left", padx=6)
         ttk.Label(actions, textvariable=self.status_var, foreground="#006400").pack(side="right")
 
@@ -462,6 +463,15 @@ class ToolGUI:
         self.log_text.see("end")
         self.log_text.configure(state="disabled")
 
+    @staticmethod
+    def _child_env():
+        """强制子进程以 UTF-8 输出，避免 Windows 下中文日志乱码。"""
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "utf-8"
+        env["PYTHONUTF8"] = "1"
+        env["PYTHONUNBUFFERED"] = "1"
+        return env
+
     def run_tool(self):
         if self.running:
             return
@@ -478,6 +488,7 @@ class ToolGUI:
                 cmd, cwd=workdir, stdin=subprocess.DEVNULL,
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                 text=True, encoding="utf-8", errors="replace", bufsize=1,
+                env=self._child_env(),
                 creationflags=creationflags,
             )
         except Exception as e:
@@ -541,11 +552,38 @@ class ToolGUI:
             out = subprocess.check_output([py, "-c", code], text=True,
                                           encoding="utf-8", errors="replace",
                                           stderr=subprocess.STDOUT,
+                                          env=self._child_env(),
                                           creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)
                                           if sys.platform == "win32" else 0)
             self._log(out)
         except Exception as e:
             self._log(f"检查失败：{e}\n", "err")
+
+    def install_deps(self):
+        """在当前选择的 Python 解释器中安装全部第三方依赖。"""
+        if self.running:
+            return
+        py = self.python_var.get().strip() or sys.executable
+        req = os.path.join(HERE, "requirements.txt")
+        cmd = [py, "-m", "pip", "install", "-r", req]
+        self._log(f"\n===== 安装依赖：{py} =====\n", "info")
+        self._log("命令：" + " ".join(cmd) + "\n\n")
+        creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0) if sys.platform == "win32" else 0
+        try:
+            self.proc = subprocess.Popen(
+                cmd, cwd=HERE, stdin=subprocess.DEVNULL,
+                stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                text=True, encoding="utf-8", errors="replace", bufsize=1,
+                env=self._child_env(), creationflags=creationflags,
+            )
+        except Exception as e:
+            self._log(f"启动失败：{e}\n", "err")
+            return
+        self.running = True
+        self.run_btn.configure(state="disabled")
+        self.stop_btn.configure(state="normal")
+        self.status_var.set("安装依赖中...")
+        threading.Thread(target=self._reader, args=(self.proc,), daemon=True).start()
 
     def stop_tool(self):
         if self.proc and self.running:
